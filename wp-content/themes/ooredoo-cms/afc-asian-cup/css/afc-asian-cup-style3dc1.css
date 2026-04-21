@@ -1,0 +1,1296 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  .ooredoo-afc-wrappeer {
+    margin-top: 143px;
+  }
+  
+  @media (max-width: 820px) {
+    .ooredoo-afc-wrappeer {
+      margin-top: 96px;
+    }
+  }
+  
+  .ooredoo-afc-wrappeer .container {
+    max-width: 1200px;
+    padding: 0 20px;
+  }
+  
+  @media (min-width: 1025px) {
+    .ooredoo-afc-wrappeer .container {
+      padding: 0;
+    }
+  }
+  
+  .link-with-arrow {
+    color: #ED1B24;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: "Noto Sans", sans-serif, Helvetica;
+    line-height: 17px;
+  }
+  
+  @media (max-width: 820px) {
+    .link-with-arrow {
+      font-size: 12px;
+    }
+  }
+  
+  .link-with-arrow::after {
+    content: "";
+    background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/afc-asian-cup/images/Open-CTA-Arrow.svg") no-repeat center center;
+    background-size: cover;
+    width: 25px;
+    height: 8px;
+    display: inline-block;
+    margin-left: 5px;
+  }
+  
+  .link-with-arrow:hover {
+    color: #ED1B24;
+    text-decoration: none;
+  }
+  
+  .smooth-move {
+    transition: all 0.5s ease-in-out;
+  }
+  
+  .afc-banner .container {
+    max-width: 1366px;
+    padding: 0;
+  }
+  
+  .afc-banner img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+  
+  .afc-countdown .container {
+    overflow: hidden;
+    background-color: #43398E;
+    padding: 29px 0 27px;
+    max-width: 1366px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-countdown .container {
+      padding: 22px 0 21px;
+    }
+  }
+  
+  .afc-countdown__wrapper {
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+    margin: auto;
+    position: relative;
+  }
+  
+  .afc-countdown__wrapper::before,
+  .afc-countdown__wrapper::after {
+    content: "";
+    display: inline-block;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    position: absolute;
+  }
+  
+  .afc-countdown__wrapper::before {
+    background-image: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/afc-asian-cup/images/AFC/afc-logo.svg");
+    width: 80px;
+    height: 29px;
+    min-width: 80px;
+    min-height: 29px;
+    left: -123px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-countdown__wrapper::before {
+      width: 56px;
+      height: 25px;
+      min-width: 56px;
+      min-height: 25px;
+      left: -69px;
+    }
+  }
+  
+  .afc-countdown__wrapper::after {
+    background-image: url("../images/AFC/afc-cup.png");
+    width: 36px;
+    height: 57px;
+    min-width: 36px;
+    min-height: 57px;
+    right: -76px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-countdown__wrapper::after {
+      width: 30px;
+      height: 49px;
+      min-width: 30px;
+      min-height: 49px;
+      right: -58px;
+      top: -1px;
+    }
+  }
+  
+  .afc-countdown__item:not(:last-child) {
+    margin-right: 22px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-countdown__item:not(:last-child) {
+      margin-right: 16px;
+    }
+  }
+  
+  .afc-countdown__item:not(:last-child) .afc-countdown__timer {
+    position: relative;
+  }
+  
+  .afc-countdown__item:not(:last-child) .afc-countdown__timer::after {
+    content: ":";
+    font-size: 23px;
+    position: absolute;
+    right: -14px;
+    top: -2px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-countdown__item:not(:last-child) .afc-countdown__timer::after {
+      right: -11px;
+    }
+  }
+  
+  .afc-countdown__timer {
+    font: normal normal bold 40px/31px "Rubik", sans-serif;
+    color: #FFFFFF;
+    margin-bottom: 6px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-countdown__timer {
+      font-size: 30px;
+      line-height: 28px;
+      margin-bottom: 1px;
+    }
+  }
+  
+  .afc-countdown__label {
+    font: normal normal 500 14px/17px "Rubik", sans-serif;
+    color: #FFFFFF;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-countdown__label {
+      font-size: 12px;
+      line-height: 14px;
+    }
+  }
+  
+  .afc-info {
+    padding: 34px 0 22px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-info {
+      padding: 25px 0;
+      text-align: center;
+    }
+  }
+  
+  @media (max-width: 820px) {
+    .afc-info .container .row>div:first-child {
+      order: 2;
+    }
+  
+    .afc-info .container .row>div:last-child {
+      order: 1;
+    }
+  }
+  
+  .afc-info__title {
+    font: normal normal normal 16px/22px "Rubik", sans-serif;
+    color: #ED1C24;
+    margin: 0 0 12px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-info__title {
+      margin-bottom: 12px;
+    }
+  }
+  
+  .afc-info__big-title {
+    font: normal normal bold 32px/38px "Rubik", sans-serif;
+    color: #1F1C1D;
+    margin: 0 0 16px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-info__big-title {
+      font-size: 24px;
+      line-height: 28px;
+      margin-bottom: 18px;
+    }
+  }
+  
+  .afc-info__brief {
+    font: normal normal normal 16px/22px "Rubik", sans-serif;
+    color: #212529;
+    margin: 0;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-info__brief {
+      font-size: 14px;
+    }
+  }
+  
+  .afc-info__img img {
+    width: 222px;
+    height: 230px;
+    max-width: 222px;
+    max-height: 230px;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-info__img img {
+      width: 126px;
+      height: 130px;
+      max-width: 126px;
+      max-height: 130px;
+      margin-top: -36px;
+      margin-bottom: -16px;
+    }
+  }
+  
+  .home-plus {
+    background-color: #F8F7FD;
+    padding: 80px 0;
+  }
+  
+  @media (max-width: 820px) {
+    .home-plus {
+      padding: 47px 0 40px;
+    }
+  }
+  
+  @media (max-width: 820px) {
+    .home-plus .container .row>div:not(:last-child) {
+      margin-bottom: 19px;
+    }
+  }
+  
+  .home-plus__title {
+    font: normal normal 600 28px/33px "Rubik", sans-serif;
+    color: #1F1C1D;
+    margin: 0 0 6px;
+  }
+  
+  @media (max-width: 820px) {
+    .home-plus__title {
+      font-size: 20px;
+      line-height: 24px;
+      margin-bottom: 7px;
+    }
+  }
+  
+  .home-plus__brief {
+    font: normal normal normal 14px/18px "Noto Sans", sans-serif, Helvetica;
+    color: #1F1C1D;
+    margin-bottom: 22px;
+  }
+  
+  @media (max-width: 820px) {
+    .home-plus__brief {
+      line-height: 22px;
+      margin-bottom: 24px;
+    }
+  }
+  
+  .home-plus__card {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 19px 20px;
+    box-shadow: 0px 1px 30px rgba(0, 0, 0, 0.0705882353);
+    height: 100%;
+    min-height: 140px;
+  }
+  
+  .home-plus__card__title {
+    font: normal normal 600 18px/22px Rubik;
+    color: #000000;
+    margin: 0 0 6px;
+  }
+  
+  @media (max-width: 820px) {
+    .home-plus__card__title {
+      font-size: 18px;
+      line-height: 22px;
+      margin-bottom: 6px;
+    }
+  }
+  
+  .home-plus__card__brief {
+    font: normal normal normal 14px/21px "Noto Sans", sans-serif, Helvetica;
+    color: #747474;
+    margin-bottom: 14px;
+  }
+  
+  @media (max-width: 820px) {
+    .home-plus__card__brief {
+      font-size: 14px;
+      line-height: 21px;
+      margin-bottom: 14px;
+    }
+  }
+  
+  .home-plus__card__credits {
+    margin-top: auto;
+  }
+  
+  .home-plus__card__credits img {
+    width: 17px;
+    height: 15px;
+    max-width: 17px;
+    max-height: 15px;
+    -o-object-fit: contain;
+    object-fit: contain;
+    margin-right: 8px;
+  }
+  
+  .home-plus__card__credits span {
+    font: normal normal 600 16px/22px "Noto Sans", sans-serif, Helvetica;
+    color: rgba(0, 0, 0, 0.8705882353);
+  }
+  
+  .home-plus__img {
+    margin-right: 16px;
+  }
+  
+  .home-plus__img img {
+    width: 54px;
+    height: 54px;
+    max-width: 54px;
+    max-height: 54px;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  
+  .home-plus__info {
+    height: 100%;
+  }
+  
+  .afc-quez {
+    background-color: #0E1A4B;
+    padding: 100px 0;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-quez {
+      padding: 40px 0;
+    }
+  }
+  
+  @media (max-width: 820px) {
+    .afc-quez .container .row>div:not(:last-child) {
+      margin-bottom: 32px;
+    }
+  }
+  
+  .afc-quez__title {
+    font: normal normal 600 22px/24px "Rubik", sans-serif;
+    color: #FFFFFF;
+    margin: 0 0 24px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-quez__title {
+      margin-bottom: 16px;
+    }
+  }
+  
+  .afc-quez__brief {
+    font: normal normal normal 16px/24px "Noto Sans", sans-serif, Helvetica;
+    color: #dfdfdf;
+    margin: 0;
+  }
+  
+  .afc-quez__brief a {
+    color: #dfdfdf !important;
+    text-decoration: underline !important;
+  }
+  
+  .legacy-plans {
+    padding: 100px 0 0;
+  }
+  
+  @media (max-width: 820px) {
+    .legacy-plans {
+      padding-top: 40px;
+    }
+  }
+  
+  .legacy-plans>.container>.row {
+    padding-bottom: 40px;
+  }
+  
+  @media (max-width: 820px) {
+    .legacy-plans>.container>.row>div:not(:last-child) {
+      margin-bottom: 18px;
+    }
+  }
+  
+  .legacy-plans__title {
+    font: normal normal 600 28px/33px "Rubik", sans-serif;
+    color: #1F1C1D;
+    margin: 0 0 6px;
+  }
+  
+  @media (max-width: 820px) {
+    .legacy-plans__title {
+      font-size: 24px;
+      line-height: 28px;
+      margin-bottom: 7px;
+    }
+  }
+  
+  .legacy-plans__desc {
+    font: normal normal normal 14px/18px "Noto Sans", sans-serif, Helvetica;
+    color: #1F1C1D;
+    margin-bottom: 24px;
+  }
+  
+  @media (max-width: 820px) {
+    .legacy-plans__desc {
+      margin-bottom: 32px;
+    }
+  }
+  
+  .legacy-plans__card {
+    box-shadow: 0px 1px 30px #EEEEEE;
+    border: 1px solid #EEEEEE;
+    border-radius: 16px;
+    background-color: #FFFFFF;
+    padding: 32px 73px 22px 24px;
+    height: 100%;
+    position: relative;
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  @media (max-width: 820px) {
+    .legacy-plans__card {
+      height: auto;
+    }
+  }
+  
+  .legacy-plans__card::after {
+    content: "";
+    background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/afc-asian-cup/images/AFC/rounded-chevron-right.svg") no-repeat center center;
+    background-size: contain;
+    display: block;
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    min-height: 34px;
+    position: absolute;
+    right: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .legacy-plans__card.active {
+    border: 1px solid #ED1C24;
+    box-shadow: 0px 1px 30px #FDEDED;
+  }
+  
+  .legacy-plans__card.active::after {
+    transform: translateY(-50%) rotate(90deg);
+  }
+  
+  .legacy-plans__label {
+    font: normal normal 600 16px/19px "Rubik", sans-serif;
+    color: #000000;
+    margin: 0 0 9px;
+  }
+  
+  .legacy-plans__brief {
+    font: normal normal normal 14px/21px "Noto Sans", sans-serif, Helvetica;
+    color: #747474;
+    margin-bottom: 12px;
+  }
+  
+  .legacy-plans__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 15px;
+    font: normal normal 600 14px/18px "Noto Sans", sans-serif, Helvetica;
+    color: #0053B6 !important;
+    background: #F4F4F4;
+    border-radius: 30px;
+    margin-top: auto;
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+  }
+  
+  .legacy-plans__cta.axpand-btn {
+    cursor: pointer;
+  }
+  
+  .legacy-plans__expanded-box {
+    background-color: #F4F4F4;
+    box-shadow: inset 0px 4px 15px rgba(0, 0, 0, 0.0784313725);
+    display: none;
+  }
+  
+  @media (max-width: 820px) {
+    .legacy-plans__expanded-box {
+      margin: 40px -20px 0;
+    }
+  
+    .legacy-plans__expanded-box .row {
+      margin: 0 -20px;
+    }
+  
+    .legacy-plans__expanded-box .row>div {
+      padding: 0;
+    }
+  
+    .legacy-plans__expanded-box .row .slick-slide {
+      transform: scale(1) !important;
+    }
+  }
+  
+  .legacy-plans__expanded-box>.container {
+    padding: 70px 0;
+    position: relative;
+  }
+  
+  @media (max-width: 820px) {
+    .legacy-plans__expanded-box>.container {
+      padding: 38px 22px;
+    }
+  }
+  
+  @media (min-width: 992px) and (max-width: 1025px) {
+    .legacy-plans__expanded-box>.container {
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+  }
+  
+  .legacy-plans__expanded-box>.container::after {
+    content: "";
+    display: block;
+    border-left: 13px solid transparent;
+    border-right: 13px solid transparent;
+    border-bottom: 20px solid rgba(0, 0, 0, 0.0784313725);
+    position: absolute;
+    top: -20px;
+  }
+  
+  @media (max-width: 820px) {
+    .legacy-plans__expanded-box>.container::after {
+      left: 50% !important;
+      transform: translateX(-50%) !important;
+    }
+  }
+  
+  .legacy-plans__expanded-box#expanded-box-one .container::after {
+    left: calc(16.6665% - 25px);
+  }
+  
+  .legacy-plans__expanded-box#expanded-box-two .container::after {
+    left: calc(50% - 13px);
+  }
+  
+  .legacy-plans__expanded-box#expanded-box-three .container::after {
+    left: 83.3335%;
+  }
+  
+  .legacy-plans__expanded-brief {
+    font: normal normal normal 16px/32px "Rubik", sans-serif;
+    color: #212529;
+    margin-bottom: 24px;
+  }
+  
+  @media (max-width: 820px) {
+    .legacy-plans__expanded-brief {
+      font-size: 14px;
+      line-height: 24px;
+      margin-bottom: 16px;
+    }
+  }
+  
+  .legacy-plans__plan {
+    background: #FFFFFF;
+    border-radius: 10px;
+    padding: 25px 17px;
+    height: 100%;
+  }
+  
+  .legacy-plans__plan__icon {
+    margin-right: 13px;
+  }
+  
+  .legacy-plans__plan__icon img {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    min-height: 42px;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  
+  .legacy-plans__plan__brief {
+    font: normal normal normal 14px/24px "Noto Sans", sans-serif, Helvetica;
+    color: #212529;
+    margin-bottom: 5px;
+  }
+  
+  .legacy-plans__plan__label {
+    font: normal normal 600 20px/24px "Rubik", sans-serif;
+    color: #212529;
+    margin: 0;
+  }
+  
+  .channel-nums {
+    background-color: #F9F9F9;
+    padding: 80px 0 46px;
+  }
+  
+  @media (max-width: 820px) {
+    .channel-nums {
+      padding: 40px 0;
+    }
+  }
+  
+  .channel-nums .container {
+    max-width: 996px;
+  }
+  
+  @media (max-width: 820px) {
+    .channel-nums .container .row>div:not(:last-child) {
+      margin-bottom: 18px;
+    }
+  }
+  
+  .channel-nums .table-wrapper {
+    background-color: #FFF;
+    border-radius: 16px;
+    height: 100%;
+  }
+  
+  .channel-nums__title {
+    font: normal normal 600 28px/33px "Rubik", sans-serif;
+    color: #1F1C1D;
+    margin: 0 0 24px;
+  }
+  
+  @media (max-width: 820px) {
+    .channel-nums__title {
+      font-size: 24px;
+      line-height: 28px;
+      margin-bottom: 20px;
+    }
+  }
+  
+  .channel-nums .table {
+    background-color: #FFF;
+    margin: 0;
+    border-radius: 16px;
+  }
+  
+  .channel-nums .table tr {
+    border-radius: 0;
+  }
+  
+  .channel-nums .table tr td,
+  .channel-nums .table tr th {
+    vertical-align: middle;
+  }
+  
+  .channel-nums .table tr td {
+    font: normal normal normal 14px/18px "Rubik", sans-serif;
+    color: #212529;
+    border-color: #F1F0F5;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+  
+  .channel-nums .table .main-row th {
+    font: normal normal 600 18px/18px "Rubik", sans-serif;
+    color: #212529;
+    border: none;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+  
+  .channel-nums .table .secondary-row {
+    background-color: #E6F0FF;
+  }
+  
+  .channel-nums .table .secondary-row td {
+    font: normal normal 600 16px/18px "Rubik", sans-serif;
+    color: #212529;
+    width: 33%;
+    padding-top: 0;
+    padding-bottom: 0;
+    height: 55px;
+  }
+  
+  .afc-steps {
+    background-color: #000000;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-steps {
+      padding-top: 44px;
+    }
+  }
+  
+  @media (max-width: 820px) {
+    .afc-steps .container {
+      padding: 0;
+    }
+  
+    .afc-steps .container>.row {
+      margin: 0;
+    }
+  
+    .afc-steps .container>.row div {
+      padding: 0;
+    }
+  }
+  
+  .afc-steps__content {
+    max-width: 332px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-steps__content {
+      text-align: center;
+      margin: auto;
+    }
+  }
+  
+  .afc-steps__title {
+    font: normal normal 600 28px/33px "Rubik", sans-serif;
+    color: #FFFFFF;
+    margin: 0 0 24px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-steps__title {
+      font-size: 24px;
+      line-height: 28px;
+      margin-bottom: 16px;
+    }
+  }
+  
+  .afc-steps__secondary-title {
+    font: normal normal 600 22px/24px "Rubik", sans-serif;
+    color: #FFFFFF;
+    margin: 0 0 11px;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-steps__secondary-title {
+      font-size: 20px;
+      line-height: 24px;
+      margin-bottom: 12px;
+    }
+  }
+  
+  .afc-steps__breif {
+    font: normal normal normal 16px/24px "Noto Sans", sans-serif, Helvetica;
+    color: #dfdfdf;
+    margin: 0;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-steps__breif {
+      font-size: 14px;
+      line-height: 24px;
+    }
+  }
+  
+  .afc-steps__breif a {
+    color: #FFFFFF !important;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-steps__img {
+      text-align: right;
+    }
+  }
+  
+  .afc-steps__img img {
+    width: 604px;
+    height: 361px;
+    max-width: 604px;
+    max-height: 361px;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  
+  @media (max-width: 820px) {
+    .afc-steps__img img {
+      width: 100%;
+      max-width: 428px;
+      height: auto;
+    }
+  }
+  
+  @media (min-width: 992px) and (max-width: 1025px) {
+    .afc-steps__img img {
+      max-width: 100%;
+    }
+  }
+  
+  .need-to-help-section {
+    background-color: #FFF;
+    padding: 80px 0;
+  }
+  
+  @media (max-width: 820px) {
+    .need-to-help-section {
+      padding: 40px 0;
+    }
+  }
+  
+  @media (max-width: 820px) {
+    .need-to-help-section.for-inner-page::before {
+      display: block;
+    }
+  }
+  
+  .need-to-help-section .need-to-help-box {
+    border: 1px solid #E0E0E0;
+    border-radius: 15px;
+    padding: 36px 40px;
+    background-color: #FDFDFD;
+    position: relative;
+    z-index: 7;
+  }
+  
+  @media (max-width: 820px) {
+    .need-to-help-section .need-to-help-box {
+      padding: 28px 23px 72px;
+      position: relative;
+    }
+  
+    .need-to-help-section .need-to-help-box [class*=col] {
+      position: static;
+    }
+  }
+  
+  @media (min-width: 992px) and (max-width: 1025px) {
+    .need-to-help-section .need-to-help-box {
+      padding: 36px 25px;
+    }
+  }
+  
+  .need-to-help-section .need-to-help__title {
+    color: #221E20;
+    font-size: 20px;
+    font-weight: 900;
+    font-family: "Rubik", sans-serif;
+    margin-bottom: 30px;
+    background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/afc-asian-cup/images/FAQ.svg") no-repeat left center;
+    padding-left: 67px;
+    height: 52px;
+    line-height: 52px;
+  }
+  
+  @media (max-width: 820px) {
+    .need-to-help-section .need-to-help__title {
+      width: -webkit-max-content;
+      width: -moz-max-content;
+      width: max-content;
+      margin: auto;
+      margin-bottom: 25px;
+      font-size: 25px;
+    }
+  }
+  
+  .need-to-help-section .need-to-help__description {
+    padding-left: 67px;
+  }
+  
+  @media (max-width: 820px) {
+    .need-to-help-section .need-to-help__description {
+      padding-left: 0;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+  }
+  
+  .need-to-help-section .need-to-help__description p {
+    color: #221E20;
+    font-size: 17px;
+    font-weight: normal;
+    font-family: "Noto Sans", sans-serif, Helvetica;
+    line-height: 19px;
+    margin-bottom: 30px;
+  }
+  
+  @media (max-width: 820px) {
+    .need-to-help-section .need-to-help__description p {
+      font-size: 15px;
+      line-height: 17px;
+    }
+  }
+  
+  .need-to-help-section .link-with-arrow {
+    text-transform: uppercase;
+    padding-left: 67px;
+  }
+  
+  @media (max-width: 820px) {
+    .need-to-help-section .link-with-arrow {
+      padding-left: 0;
+      position: absolute;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: -webkit-max-content;
+      width: -moz-max-content;
+      width: max-content;
+      height: 44px;
+      width: 227px;
+      background-color: #ED1B24;
+      border-radius: 50px;
+      color: #FFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 12px;
+    }
+  
+    .need-to-help-section .link-with-arrow::after {
+      display: none;
+    }
+  }
+  
+  .need-to-help-section .need-to-help__links {
+    margin-top: -8px;
+    display: flex;
+    flex-flow: row wrap;
+  }
+  
+  @media (max-width: 820px) {
+    .need-to-help-section .need-to-help__links {
+      flex-direction: column;
+    }
+  }
+  
+  .need-to-help-section .need-to-help__links li {
+    position: relative;
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+  
+  @media (max-width: 820px) {
+    .need-to-help-section .need-to-help__links li {
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+  }
+  
+  .need-to-help-section .need-to-help__links li:before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    border-radius: 50%;
+    background-color: #ED1B24;
+    margin-right: 6px;
+  }
+  
+  .need-to-help-section .need-to-help__links li a {
+    color: #2F2F2F;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: "Noto Sans", sans-serif, Helvetica;
+    line-height: 37px;
+    text-decoration: underline !important;
+  }
+  
+  .fine-print {
+    background-color: #FFF;
+    padding: 80px 0 0;
+  }
+  
+  @media (max-width: 820px) {
+    .fine-print {
+      padding: 40px 0 0;
+    }
+  }
+  
+  .fine-print .fine-print__title {
+    font-size: 20px;
+    font-weight: 900;
+    font-family: "Rubik", sans-serif;
+    line-height: 24px;
+    color: #ED1C24;
+    padding-bottom: 25px;
+    margin-bottom: 0;
+    text-transform: unset;
+  }
+  
+  @media (max-width: 820px) {
+    .fine-print .fine-print__title {
+      font-size: 17px;
+      line-height: 23px;
+      padding-bottom: 32px;
+    }
+  }
+  
+  .fine-print .accordion .card {
+    border: none;
+    border-top: 1px solid #A0A0A0 !important;
+    border-radius: 0;
+  }
+  
+  .fine-print .accordion .card:first-child {
+    border-top: 1px solid #A0A0A0;
+  }
+  
+  .fine-print .accordion .card .card-header {
+    border: none;
+    background: none;
+    padding: 15px 0;
+  }
+  
+  @media (max-width: 820px) {
+    .fine-print .accordion .card .card-header {
+      padding: 10px 0;
+    }
+  }
+  
+  .fine-print .accordion .card .card-header button {
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 24px;
+    color: #898989;
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-transform: unset;
+  }
+  
+  @media (max-width: 820px) {
+    .fine-print .accordion .card .card-header button {
+      font-size: 16px;
+      line-height: 22px;
+      width: 90%;
+      white-space: initial;
+    }
+  }
+  
+  .fine-print .accordion .card .card-header button:after {
+    content: "";
+    background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/afc-asian-cup/images/chevron-down.svg") no-repeat center center;
+    background-size: contain;
+    width: 14px;
+    height: 25px;
+    display: inline-block;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  @media (max-width: 820px) {
+    .fine-print .accordion .card .card-header button:after {
+      position: absolute;
+      right: 0;
+    }
+  }
+  
+  .fine-print .accordion .card .card-header button.active:after {
+    transform: rotate(-180deg);
+  }
+  
+  .fine-print .accordion .card .card-header button:focus {
+    box-shadow: none;
+  }
+  
+  .fine-print .accordion .card .card-body {
+    padding: 0 0 1.25rem;
+    font-family: "Noto Sans";
+  }
+  
+  .fine-print .accordion .card .card-body p {
+    font-family: "Noto Sans";
+  }
+  
+  .fine-print .fine-print__links {
+    margin: 0;
+  }
+  
+  .fine-print .fine-print__links li {
+    border-top: 1px solid #A0A0A0;
+  }
+  
+  .fine-print .fine-print__links li a {
+    color: #898989;
+    font: normal normal normal 18px/24px "Noto Sans", sans-serif, Helvetica;
+    padding: 21px 0;
+    display: inline-block;
+    text-decoration: none;
+  }
+  
+  @media (max-width: 820px) {
+    .fine-print .fine-print__links li a {
+      font-size: 16px;
+      line-height: 22px;
+    }
+  }
+  
+  .fine-print .fine-print__links li a img {
+    width: 14px;
+    height: 14px;
+    margin-left: 8px;
+  }
+  
+  .get-ooredoo-app {
+    background-color: #ED1C24;
+    padding: 50px 0;
+  }
+  
+  @media (max-width: 820px) {
+    .get-ooredoo-app {
+      padding: 30px 0;
+    }
+  }
+  
+  @media (max-width: 820px) {
+    .ooredoo-qr-code {
+      align-items: flex-start !important;
+    }
+  }
+  
+  .ooredoo-qr-code__img {
+    margin-right: 26px;
+  }
+  
+  @media (max-width: 820px) {
+    .ooredoo-qr-code__img {
+      margin-right: 14px;
+    }
+  }
+  
+  .ooredoo-qr-code__img img {
+    width: 114px;
+    height: 114px;
+    min-width: 114px;
+    min-height: 114px;
+  }
+  
+  @media (max-width: 820px) {
+    .ooredoo-qr-code__img img {
+      width: 105px;
+      height: 105px;
+      min-width: 105px;
+      min-height: 105px;
+    }
+  }
+  
+  @media (max-width: 820px) {
+    .ooredoo-qr-code__info {
+      padding-top: 8px;
+    }
+  }
+  
+  .ooredoo-qr-code__info h5 {
+    font: normal normal 600 24px/28px "Rubik", sans-serif;
+    color: #FFFFFF;
+    margin: 0 0 9px;
+  }
+  
+  @media (max-width: 820px) {
+    .ooredoo-qr-code__info h5 {
+      font-size: 16px;
+      line-height: 21px;
+      margin-bottom: 3px;
+    }
+  }
+  
+  .ooredoo-qr-code__info p {
+    font: normal normal normal 14px/31px "Noto Sans", sans-serif, Helvetica;
+    color: #FFFFFF;
+    margin: 0;
+  }
+  
+  @media (max-width: 820px) {
+    .ooredoo-qr-code__info p {
+      font-size: 10px;
+      line-height: 13px;
+      margin-bottom: 3px;
+    }
+  }
+  
+  .ooredoo-app-galleries {
+    height: 100%;
+  }
+  
+  @media (max-width: 820px) {
+    .ooredoo-app-galleries {
+      margin-left: 120px;
+      margin-top: -22px;
+    }
+  }
+  
+  .ooredoo-app-galleries a {
+    margin-right: 12px;
+    display: inline-block;
+  }
+  
+  @media (max-width: 820px) {
+    .ooredoo-app-galleries a {
+      margin-right: 5px;
+    }
+  }
+  
+  .ooredoo-app-galleries img {
+    width: 163px;
+    height: 49px;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+  
+  @media (max-width: 820px) {
+    .ooredoo-app-galleries img {
+      width: 76px;
+      height: 26px;
+    }
+  }
+  
+  @media (min-width: 992px) and (max-width: 1025px) {
+    .ooredoo-app-galleries img {
+      width: 145px;
+    }
+  }
+  .legacy-plans__cta.axpand-btn::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    z-index: 2;
+}

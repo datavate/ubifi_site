@@ -1,0 +1,2796 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&amp;display=swap");
+
+.ooredoo-one-plans .ooredoo-one-plan .ooredoo-one-plan__price span {
+  font-family: "Noto Sans";
+  font-weight: 600;
+}
+.ooredoo-one-plans .ooredoo-one__get-plan a {
+  font-family: "Rubik";
+}
+.ooredoo-services .ooredoo-service .ooredoo-service__title {
+  font-family: "Noto Sans";
+}
+.tv-packs-section .tv-packs__box .tv-packs__box-title,
+.ooredoo-device-power .tv-packs__box-title {
+  font-family: "Noto Sans";
+}
+.tv-packs-section .tv-packs__box .tv-packs__box-credits,
+.ooredoo-device-power .tv-packs__box-credits {
+  font-family: "Noto Sans";
+}
+.tv-packs-section .tv-packs__box .tv-packs__box-discover-action:after,
+.ooredoo-device-power .tv-packs__box-discover-action:after {
+  font-family: "Rubik";
+}
+.ooredoo-credits-cards .ooredoo-credits-card .ooredoo-credits-card__title {
+  font-family: "Noto Sans";
+}
+.ooredoo-device-power .router-section .router-info .router-info__label {
+  font-family: "Noto Sans";
+}
+.ooredoo-device-power
+  .router-section
+  .router-info
+  .router-info__discover:after {
+  font-family: "Rubik";
+}
+.tv-packs-section .tv-packs__box .tv-information-box .tv-summary .credit-label,
+.ooredoo-device-power .tv-information-box .tv-summary .credit-label {
+  font-family: "Noto Sans";
+}
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box
+  .tv-summary
+  .tv-information__learn-more,
+.ooredoo-device-power
+  .tv-information-box
+  .tv-summary
+  .tv-information__learn-more {
+  font-family: "Rubik";
+}
+.need-to-help-section .ooredoo-one-link {
+  font-family: "Rubik";
+}
+.fine-print .fine-print__title {
+  font-family: "Rubik";
+}
+.fine-print .accordion .card .card-header button {
+  font-family: "Noto Sans";
+}
+.ooredoo-one-link {
+  color: #ed1b24;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 17px;
+}
+
+.ooredoo-one-link::after {
+  content: "";
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/red-right-arrow.svg") no-repeat center center;
+  background-size: cover;
+  width: 15px;
+  height: 9.92px;
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.ooredoo-one-link:hover {
+  color: #ed1b24;
+}
+
+.container.tv__container {
+  max-width: 784px;
+}
+header.container {
+  max-width: calc(100vw - 190px);
+}
+.CMS-heroBanner {
+  padding: 140px 0 0;
+}
+.CMS-min-banner img{
+  border-radius: 0px;
+}
+.CMS-heroBanner .fa {
+  font-size: 34px;
+  color: #fff;
+}
+.CMS-heroBanner .slick-prev {
+  left: 20px;
+  z-index: 1;
+}
+.CMS-heroBanner .slick-next {
+  right: 20px;
+  z-index: 1;
+}
+.slick-next:before, .slick-prev:before {
+  display: none;
+}
+
+
+@media (min-width: 769px) {
+  .container.tv__container {
+    padding: 0;
+  }
+}
+
+.container.ooredoo-one__container {
+  max-width: 1094px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one__small-title,
+  .ooredoo-one__main-title {
+    padding: 0 16px;
+  }
+  .CMS-heroBanner {
+    padding: 100px 0 0;
+  }
+  .CMS-min-banner {
+      border-radius: 0px;
+  }
+  header.container {
+    max-width: 100%;
+    padding: 0;
+  }
+}
+
+.ooredoo-one__small-title {
+  color: #535353;
+  font-size: 14px;
+  font-weight: medium;
+  line-height: 19px;
+  margin-bottom: 3px;
+}
+
+.ooredoo-one__main-title {
+  color: #535353;
+  font-size: 20px;
+  font-weight: medium;
+  line-height: 24px;
+}
+
+.ooredoo-gray-wrapper {
+  background-color: #f9f9f9;
+  padding: 34px;
+  box-shadow: 0px 12px 55px 0 #ebebeb;
+  margin-bottom: 155px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-gray-wrapper {
+    padding: 0;
+  }
+}
+
+.ooredoo-main__brief {
+  padding: 0 170px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-main__brief {
+    padding: 0;
+  }
+}
+
+.ooredoo-main__brief > .ooredoo-main__brief-title {
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 26px;
+  color: #000;
+  margin-bottom: 29px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-main__brief > .ooredoo-main__brief-title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+.ooredoo-main__brief > .ooredoo-main__brief-title > span {
+  font-size: 26px;
+  color: #ed1b24;
+  display: block;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-main__brief > .ooredoo-main__brief-title > span {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+.ooredoo-main__brief > .ooredoo-main__brief-desc {
+  margin-bottom: 48px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-main__brief > .ooredoo-main__brief-desc {
+    margin-bottom: 65px;
+  }
+}
+
+.ooredoo-main__brief > .ooredoo-main__brief-desc p {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #898989;
+}
+
+.tab-to-discover-title {
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 17px;
+  color: #ed1b24;
+  margin-bottom: 53px;
+  display: none;
+}
+
+@media (max-width: 769px) {
+  .tab-to-discover-title {
+    display: block;
+  }
+}
+
+.ooredoo-one-plans {
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/curve-ooredoo-one.svg") no-repeat center top;
+  background-size: contain;
+  background-position: 0 -25px;
+  padding-bottom: 39px;
+  padding-top: 35px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans {
+    padding-bottom: 86px;
+    background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/curve-ooredoo-one-mobile.svg") no-repeat center
+      top;
+    background-size: contain;
+    background-position: 0 -25px;
+  }
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .main-titles {
+    padding: 0 60px;
+  }
+}
+
+.ooredoo-one-plans .main-titles > .ooredoo-one-title,
+.ooredoo-one-plans .main-titles > .ooredoo-one-sub-title {
+  font-size: 25px;
+  font-weight: 900;
+  line-height: 30px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .main-titles > .ooredoo-one-title,
+  .ooredoo-one-plans .main-titles > .ooredoo-one-sub-title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+.ooredoo-one-plans .main-titles > .ooredoo-one-title {
+  color: #221e20;
+  margin-bottom: 5px;
+}
+
+.ooredoo-one-plans .main-titles > .ooredoo-one-sub-title {
+  color: #ed1b24;
+  margin-bottom: 70px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .main-titles > .ooredoo-one-sub-title {
+    margin-bottom: 50px;
+  }
+}
+
+.ooredoo-one-plans .ooredoo-one-plan {
+  padding: 20px 16px 16px;
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  box-shadow: 0px 0px 4px #0000001c;
+  position: relative;
+  margin-bottom: 42px;
+  background-color: #fff;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .ooredoo-one-plan {
+    margin-bottom: 20px;
+  }
+  .ooredoo-one-plans .ooredoo-one-plan.best-seller {
+    margin-top: 21px;
+  }
+}
+
+.ooredoo-one-plans .ooredoo-one-plan .ooredoo-one-plan__mbs {
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 22px;
+  color: #221e20;
+  margin-bottom: 0;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .ooredoo-one-plan .ooredoo-one-plan__mbs {
+    font-size: 16px;
+    line-height: 28px;
+  }
+}
+
+.ooredoo-one-plans .ooredoo-one-plan .ooredoo-one-plan__credits {
+  font-size: 15px;
+  font-weight: 900;
+  line-height: 35px;
+  color: #525252;
+  margin-bottom: 3px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .ooredoo-one-plan .ooredoo-one-plan__credits {
+    line-height: 18px;
+    position: absolute;
+    right: 16px;
+    top: 25px;
+  }
+}
+
+.ooredoo-one-plans .ooredoo-one-plan .ooredoo-one-plan__price {
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 35px;
+  color: #ed1b24;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .ooredoo-one-plan .ooredoo-one-plan__price {
+    font-size: 16px;
+    margin-top: -7px;
+  }
+}
+
+.ooredoo-one-plans .ooredoo-one-plan .ooredoo-one-plan__price span {
+  font-size: 15px;
+  font-weight: normal;
+  line-height: 35px;
+  color: #211e20;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .ooredoo-one-plan .ooredoo-one-plan__price span {
+    font-size: 13px;
+  }
+}
+
+.ooredoo-one-plans .ooredoo-one-plan .ooredoo-one-plan__fetures {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ooredoo-one-plans
+  .ooredoo-one-plan
+  .ooredoo-one-plan__fetures
+  .ooredoo-one-plan__fetures-item
+  > span {
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 17px;
+  color: #5f5f5f;
+}
+
+.ooredoo-one-plans
+  .ooredoo-one-plan
+  .ooredoo-one-plan__fetures
+  .ooredoo-one-plan__fetures-item
+  img {
+  width: 15px;
+  height: 15px;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+
+.ooredoo-one-plans
+  .ooredoo-one-plan
+  .ooredoo-one-plan__fetures
+  .ooredoo-one-plan__fetures-label {
+  font-size: 12px;
+  font-weight: normal;
+  line-height: 17px;
+  color: #221e20;
+}
+
+.ooredoo-one-plans .ooredoo-one-plan .best-seller-label {
+  position: absolute;
+  top: -26px;
+  left: 22px;
+  background-color: #ed1b24;
+  border-radius: 5px 5px 0 0;
+  color: #fff;
+  font-size: 10px;
+  font-weight: bold;
+  line-height: 13px;
+  height: 26px;
+  min-width: 74px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .ooredoo-one-plan .best-seller-label {
+    font-size: 13px;
+    line-height: 18px;
+    min-width: 95px;
+  }
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .ooredoo-one__get-plan {
+    margin-top: 0;
+    /* margin-top: 33px; */
+  }
+}
+@media (min-width: 769px) {
+  .ooredoo-one-plans .ooredoo-one__get-plan {
+    margin-top: -27px;
+  }
+}
+
+.ooredoo-one-plans .ooredoo-one__get-plan a {
+  background-color: #ed1b24;
+  border-radius: 50px;
+  display: inline-block;
+  text-align: center;
+  padding: 12px 40px;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 17px;
+  color: #fff;
+  margin-bottom: 17px;
+  cursor: pointer;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .ooredoo-one__get-plan a {
+    margin-bottom: 10px;
+  }
+}
+
+.ooredoo-one-plans .ooredoo-one__get-plan span {
+  color: #3e3e3e;
+  font-size: 12px;
+  font-weight: 500;
+  font-style: italic;
+  line-height: 17px;
+}
+
+.ooredoo-services {
+  margin-bottom: 126px;
+  padding: 0 50px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-services {
+    padding: 0;
+  }
+}
+
+.ooredoo-services > .row {
+  justify-content: center;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-services > .row.sticky-services {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #f9f9f9;
+    padding: 20px 15px;
+    z-index: 9999;
+    box-shadow: 0 6px 47px -10px #888;
+  }
+}
+
+.ooredoo-services .ooredoo-service .ooredoo-service__img {
+  width: 36px;
+  height: 36px;
+  margin: auto;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.ooredoo-services .ooredoo-service .ooredoo-service__img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+
+.ooredoo-services .ooredoo-service .ooredoo-service__title {
+  font-size: 13px;
+  font-weight: 700; /*500;*/
+  line-height: 18px;
+  color: #5a5a5a;
+  max-width: 152px;
+  margin: auto;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-services .ooredoo-service .ooredoo-service__title {
+    font-size: 11px;
+    line-height: 15px;
+  }
+}
+
+.ooredoo-entertainment .tv-tabs.tv-packs-section .nav-tabs {
+  margin: 0 170px;
+  border-bottom: 2px solid #e8e8e8;
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 29px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-entertainment .tv-tabs.tv-packs-section .nav-tabs {
+    margin: 0;
+    flex-wrap: nowrap;
+    margin-bottom: 26px;
+  }
+}
+
+.ooredoo-entertainment .tv-tabs.tv-packs-section .nav-tabs .nav-link {
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-size: 15px;
+  font-weight: 600;
+  color: #363636;
+  line-height: 20px;
+  padding: 10px 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-entertainment .tv-tabs.tv-packs-section .nav-tabs .nav-link {
+    font-size: 14px;
+    line-height: 19px;
+    text-align: center;
+    padding: 10px;
+  }
+}
+
+.ooredoo-entertainment .tv-tabs.tv-packs-section .nav-tabs .nav-link.active,
+.ooredoo-entertainment .tv-tabs.tv-packs-section .nav-tabs .nav-link:hover {
+  border-bottom: 3px solid #ed1b24 !important;
+  color: #ed1b24;
+}
+
+.ooredoo-entertainment .tv-tabs.tv-packs-section .tab-content {
+  padding: 0 90px;
+  margin-bottom: 55px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-entertainment .tv-tabs.tv-packs-section .tab-content {
+    padding: 0;
+    margin-bottom: 108px;
+  }
+}
+
+.ooredoo-entertainment
+  .tv-tabs.tv-packs-section
+  .tab-content
+  .tv-tab-description {
+  max-width: 693px;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.ooredoo-entertainment
+  .tv-tabs.tv-packs-section
+  .tab-content
+  .tv-tab-description
+  p {
+  font-size: 15px;
+  font-weight: 600;
+  color: #898989;
+  line-height: 20px;
+}
+
+.ooredoo-entertainment .tv-tabs.tv-packs-section .tab-content .tv-packs__box {
+  min-width: 135px;
+}
+
+.ooredoo-entertainment .tv-tabs.tv-packs-section .tab-content .tab-pane.active {
+  display: block !important;
+}
+
+.ooredoo-entertainment .tv-tabs.tv-packs-section .tab-content .tab-pane > .row {
+  justify-content: center;
+}
+
+.ooredoo-entertainment
+  .tv-tabs.tv-packs-section
+  .tab-content
+  .tab-pane
+  > .row
+  > [class*="col"] {
+  flex: 0 0 20%;
+  max-width: 20%;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-entertainment
+    .tv-tabs.tv-packs-section
+    .tab-content
+    .tab-pane
+    > .row
+    > [class*="col"] {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+.ooredoo-credits-cards .ooredoo-credits-cards__title {
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 26px;
+  color: #000;
+  margin-bottom: 63px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-credits-cards .ooredoo-credits-cards__title {
+    font-size: 20px;
+    line-height: 24px;
+    margin-bottom: 13px;
+  }
+}
+
+.ooredoo-credits-cards .ooredoo-credits-cards__title > span {
+  color: #ed1b24;
+}
+
+.ooredoo-credits-cards .ooredoo-credits-card {
+  padding: 29px 36px 17px;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+  height: 100%;
+  background-color: #fff;
+}
+
+/* .ooredoo-credits-cards .ooredoo-credits-card:hover {
+	background-color: #FFF;
+} */
+
+.ooredoo-credits-cards .ooredoo-credits-card .ooredoo-credits-card__title {
+  width: 177px;
+  border-bottom: 3px solid #ed1b24;
+  margin: auto;
+  color: #000;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  padding: 10px 0;
+  margin-bottom: 22px;
+}
+
+.ooredoo-credits-cards
+  .ooredoo-credits-card
+  .ooredoo-credits-card__description {
+  max-width: 284px;
+  margin: auto;
+}
+
+.ooredoo-credits-cards
+  .ooredoo-credits-card
+  .ooredoo-credits-card__description
+  > p {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #5a5a5a;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-credits-cards
+    .ooredoo-credits-card
+    .ooredoo-credits-card__description
+    > p {
+    margin-bottom: 0;
+  }
+}
+
+.ooredoo-device-power {
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/gredient-denq-bg.svg") no-repeat bottom center;
+  background-size: contain;
+  padding-bottom: 54px;
+  margin-bottom: -2px !important;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-device-power {
+    padding-bottom: 21px;
+  }
+}
+
+.ooredoo-device-power .device-cards {
+  margin-top: 35px;
+  margin-bottom: 48px;
+  /* padding: 0 235px; */
+}
+.ooredoo-device-power .device-card {
+  background-color: #fafafa;
+  padding: 20px 10px;
+  border-radius: 25px;
+  height: 100%;
+}
+.ooredoo-device-power .device-card p.device-card__device_description {
+  color: #5a5a5a;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: normal;
+  margin-top: 16px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-device-power .device-cards {
+    padding: 0;
+    padding-left: 21px;
+  }
+  .ooredoo-device-power .device-cards > .row [class*="col"] {
+    padding: 0;
+    max-width: 100%;
+  }
+  .ooredoo-device-power .device-cards > .row .slick-slide {
+    margin-right: 38px;
+    width: 230px !important;
+    height: auto; 
+  }
+  .ooredoo-device-power .device-cards > .row .slick-slide > div,
+  .ooredoo-device-power .device-cards > .row .slick-slide > div > div {
+    height: 100%;
+  }
+  .ooredoo-device-power .device-cards > .row .slick-track {
+    display: flex;
+  }
+}
+
+.ooredoo-device-power .device-cards .device-card .device-card__icon {
+  width: 35px;
+  height: 35px;
+  margin: auto;
+  margin-bottom: 22.5px;
+}
+
+.ooredoo-device-power .device-cards .device-card .device-card__icon img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+
+.ooredoo-device-power .device-cards .device-card .device-card__title {
+  font-size: 13px;
+  font-weight: normal;
+  font-family: "Noto Sans";
+  line-height: 18px;
+  color: #000;
+  width: 115px;
+  margin: auto;
+  font-weight: 700;
+}
+
+.ooredoo-device-power .router-section {
+  margin: 0 260px;
+  box-shadow: 0px 0px 4px #0000001c;
+  border-radius: 10px;
+  background-color: #ffffff;
+  border: 1px solid #f0f0f0;
+  padding: 19px 26px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-device-power .router-section {
+    margin: 0;
+    padding-left: 7px;
+    padding-right: 7px;
+    background-color: #fff;
+  }
+}
+
+.ooredoo-device-power
+  .router-section
+  + .tv-information-box
+  .tv-mobile-hide-button {
+  display: none;
+}
+
+.ooredoo-device-power .router-section .router-info .router-info__title {
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 21px;
+  color: #221e20;
+  margin-bottom: 12px;
+}
+.ooredoo-device-power .router-section .router-info {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 769px) {
+  .ooredoo-device-power .router-section .router-info .router-info__title {
+    margin-bottom: 8.5px;
+  }
+}
+
+.ooredoo-device-power .router-section .router-info .router-info__label {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #ed1b24;
+  margin-bottom: 17px;
+  background-color: rgba(237, 27, 36, 0.05);
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+  padding: 5px 9px;
+  border-radius: 5px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-device-power .router-section .router-info .router-info__label {
+    font-size: 12px;
+    margin-bottom: 13px;
+  }
+}
+
+.ooredoo-device-power .router-section .router-info .router-info__description {
+  margin-bottom: 15px;
+  color: #939393;
+}
+
+.ooredoo-device-power .router-section .router-info .router-info__description p {
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 19px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-device-power .router-section .router-info .router-info__description {
+    font-size: 12px;
+    line-height: 17px;
+  }
+}
+
+.ooredoo-device-power .router-section .router-info .router-info__discover {
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 16px;
+  text-transform: uppercase;
+  color: #ed1b24;
+  padding: 0 15px;
+  position: relative;
+  margin-top: auto;
+  width: max-content;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-device-power .router-section .router-info .router-info__discover {
+    padding: 0 8px;
+  }
+}
+
+.ooredoo-device-power
+  .router-section
+  .router-info
+  .router-info__discover:after {
+  content: "DISCOVER";
+}
+
+.ooredoo-device-power
+  .router-section
+  .router-info
+  .router-info__discover.active:after {
+  content: "HIDE";
+}
+
+.ooredoo-device-power .router-section .router-device-img {
+  width: 119px;
+  height: 169px;
+  margin: auto;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-device-power .router-section .router-device-img {
+    width: auto;
+    height: auto;
+    text-align: center;
+  }
+}
+
+.ooredoo-device-power .router-section .router-device-img img {
+  max-width: 102px;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+
+.ooredoo-tv-experience {
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/benq-bg.svg") no-repeat center center;
+  background-size: cover;
+  padding-top: 50px;
+}
+
+.ooredoo-tv-experience .tv-experience-media {
+  padding: 0 170px;
+}
+
+@media (max-width: 769px) {
+  .ooredoo-tv-experience .tv-experience-media {
+    padding: 0;
+  }
+}
+
+.ooredoo-tv-experience .tv-experience-media img,
+.ooredoo-tv-experience .tv-experience-media video {
+  width: 100%;
+  height: auto;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+
+.need-to-help-section {
+  margin: 128px 0 58px;
+}
+
+.need-to-help-section .need-to-help-box {
+  border: 1px solid #e0e0e0;
+  border-radius: 15px;
+  padding: 36px 40px;
+  background-color: #fdfdfd;
+}
+
+@media (max-width: 769px) {
+  .need-to-help-section .need-to-help-box {
+    padding: 28px 23px 97px;
+    position: relative;
+  }
+  .need-to-help-section .need-to-help-box [class*="col"] {
+    position: static;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1025px) {
+  .need-to-help-section .need-to-help-box {
+    padding: 36px 25px;
+  }
+}
+
+.need-to-help-section .need-to-help__title {
+  color: #221e20;
+  font-size: 20px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/FAQ.svg") no-repeat left center;
+  padding-left: 67px;
+  height: 52px;
+  line-height: 52px;
+}
+
+@media (max-width: 769px) {
+  .need-to-help-section .need-to-help__title {
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+    margin: auto;
+    margin-bottom: 25px;
+    font-size: 25px;
+  }
+}
+
+.need-to-help-section .need-to-help__description {
+  padding-left: 67px;
+}
+
+@media (max-width: 769px) {
+  .need-to-help-section .need-to-help__description {
+    padding-left: 0;
+    text-align: center;
+    margin-bottom: 25px;
+  }
+}
+
+.need-to-help-section .need-to-help__description p {
+  color: #221e20;
+  font-size: 17px;
+  font-weight: normal;
+  line-height: 19px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 769px) {
+  .need-to-help-section .need-to-help__description p {
+    font-size: 15px;
+    line-height: 17px;
+  }
+}
+
+.need-to-help-section .ooredoo-one-link {
+  text-transform: uppercase;
+  padding-left: 67px;
+}
+
+@media (max-width: 769px) {
+  .need-to-help-section .ooredoo-one-link {
+    padding-left: 0;
+    position: absolute;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+    height: 44px;
+    width: 227px;
+    background-color: #ed1b24;
+    border-radius: 50px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 12px;
+  }
+  .need-to-help-section .ooredoo-one-link::after {
+    display: none;
+  }
+}
+
+.need-to-help-section .need-to-help__links {
+  margin-top: -8px;
+  display: flex;
+  flex-flow: row wrap;
+}
+
+@media (max-width: 769px) {
+  .need-to-help-section .need-to-help__links {
+    flex-direction: column;
+  }
+}
+
+.need-to-help-section .need-to-help__links li {
+  position: relative;
+  flex: 0 0 50%;
+  max-width: 50%;
+}
+
+@media (max-width: 769px) {
+  .need-to-help-section .need-to-help__links li {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+.need-to-help-section .need-to-help__links li:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+  border-radius: 50%;
+  background-color: #ed1b24;
+  margin-right: 6px;
+}
+
+.need-to-help-section .need-to-help__links li a {
+  color: #2f2f2f;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 37px;
+  text-decoration: underline !important;
+}
+
+.fine-print .fine-print__title {
+  font-size: 22px;
+  font-weight: normal;
+  line-height: 33px;
+  color: #221e20;
+  margin-bottom: 25px;
+}
+.fine-print .card-body {
+  padding: 0px;
+  padding-bottom: 10px;
+}
+
+@media (max-width: 769px) {
+  .fine-print .fine-print__title {
+    font-size: 17px;
+    line-height: 23px;
+  }
+}
+
+.fine-print .accordion .card {
+  border: none;
+  border-bottom: 1px solid #a0a0a0 !important;
+}
+
+.fine-print .accordion .card:first-child {
+  border-top: 1px solid #a0a0a0;
+}
+
+.fine-print .accordion .card .card-header {
+  border: none;
+  background: none;
+  padding: 15px 0;
+}
+
+@media (max-width: 769px) {
+  .fine-print .accordion .card .card-header {
+    padding: 23px 0;
+  }
+}
+
+.fine-print .accordion .card .card-header button {
+  font-size: 18px;
+  font-weight: normal;
+  line-height: 24px;
+  color: #898989;
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-transform: initial;
+}
+
+@media (max-width: 769px) {
+  .fine-print .accordion .card .card-header button {
+    font-size: 16px;
+    line-height: 22px;
+    width: 90%;
+    white-space: initial;
+  }
+}
+
+.fine-print .accordion .card .card-header button:after {
+  content: "";
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/chevron-down.svg") no-repeat center center;
+  background-size: contain;
+  width: 14px;
+  height: 25px;
+  display: inline-block;
+  transition: all 0.3s ease-in-out;
+}
+
+@media (max-width: 769px) {
+  .fine-print .accordion .card .card-header button:after {
+    position: absolute;
+    right: 0;
+  }
+}
+
+.fine-print .accordion .card .card-header button.active:after {
+  transform: rotate(-180deg);
+}
+
+.fine-print .accordion .card .card-header button:focus {
+  box-shadow: none;
+}
+
+.looking-for-answers .looking-for-answers__box {
+  border: 1px solid #e0e0e0;
+  border-radius: 15px;
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/looking-for-answers.svg") no-repeat left top;
+  background-color: #f6f6f6;
+  margin: 58px 0;
+  padding: 50px 44px 19px 106px;
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers .looking-for-answers__box {
+    margin-top: 35px;
+    padding: 50px 17px;
+    background-size: 98px;
+    text-align: center;
+  }
+}
+
+.looking-for-answers .looking-for-answers__box .answer-box {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.looking-for-answers .looking-for-answers__box .answer-box__title {
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 24px;
+  color: #221e20;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers .looking-for-answers__box .answer-box__title {
+    font-size: 25px;
+    line-height: 30px;
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers .looking-for-answers__box .answer-box__description {
+    margin-bottom: 50px;
+  }
+}
+
+.looking-for-answers .looking-for-answers__box .answer-box__description p {
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 19px;
+  color: #727272;
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers .looking-for-answers__box .answer-box__description p {
+    font-size: 15px;
+    line-height: 17px;
+  }
+}
+
+.looking-for-answers .looking-for-answers__box .answer-box__cat-title {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers .looking-for-answers__box .answer-box__cat-title {
+    justify-content: center;
+    flex-direction: column;
+  }
+}
+
+.looking-for-answers .looking-for-answers__box .answer-box__cat-title img {
+  margin-right: 11px;
+}
+
+@media (min-width: 769px) {
+  .looking-for-answers .looking-for-answers__box .answer-box__cat-title img {
+    max-width: 27px;
+  }
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers .looking-for-answers__box .answer-box__cat-title img {
+    display: none;
+  }
+}
+
+.looking-for-answers
+  .looking-for-answers__box
+  .answer-box__cat-title
+  img.cat-img-mobile {
+  display: none;
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers
+    .looking-for-answers__box
+    .answer-box__cat-title
+    img.cat-img-mobile {
+    display: block;
+    margin-right: 0;
+    margin-bottom: 7px;
+    width: 50px;
+    height: 50px;
+    -o-object-fit: contain;
+    object-fit: contain;
+  }
+}
+
+.looking-for-answers .looking-for-answers__box .answer-box__cat-title h2 {
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 21px;
+  color: #2f2f2f;
+  margin-bottom: 0;
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers .looking-for-answers__box .answer-box__cat-title h2 {
+    font-size: 12px;
+    line-height: 15px;
+    text-transform: uppercase;
+    margin-bottom: 0;
+  }
+}
+
+.looking-for-answers .looking-for-answers__box .answer-box__cat-description {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers .looking-for-answers__box .answer-box__cat-description {
+    display: none;
+  }
+}
+
+.looking-for-answers .looking-for-answers__box .answer-box__cat-description p {
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 19px;
+  color: #727272;
+  margin-bottom: 0;
+}
+
+.looking-for-answers .looking-for-answers__box .ooredoo-one-link {
+  margin-top: auto;
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers .looking-for-answers__box .ooredoo-one-link {
+    font-size: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 9;
+  }
+  .looking-for-answers .looking-for-answers__box .ooredoo-one-link::after {
+    display: none;
+  }
+}
+
+.looking-for-answers.for-tv-page {
+  background-color: #fafafa;
+  padding: 139px 0;
+}
+
+@media (max-width: 769px) {
+  .looking-for-answers.for-tv-page {
+    padding: 152px 0 56px;
+  }
+}
+
+.looking-for-answers.for-tv-page .looking-for-answers__box {
+  margin: 0;
+  background-color: #fff;
+}
+
+.tv-brief {
+  margin-bottom: 33px;
+  margin-top: 180px;
+}
+
+@media (max-width: 769px) {
+  .tv-brief {
+    margin-bottom: 53px;
+  }
+}
+
+.tv-brief .tv-brief__box {
+  border: 1px solid #fafafa;
+  border-radius: 10px 10px 0 0;
+  padding: 22px 20px;
+}
+
+.tv-brief .tv-brief__box .tv-brief__box-info {
+  display: flex;
+  align-items: center;
+}
+
+.tv-brief .tv-brief__box .tv-brief__box-info img {
+  width: 40px;
+  height: 40px;
+  -o-object-fit: cover;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-right: 25.5px;
+}
+
+@media (max-width: 769px) {
+  .tv-brief .tv-brief__box .tv-brief__box-info img {
+    margin-right: 9px;
+  }
+}
+
+.tv-brief .tv-brief__box .tv-brief__box-info .tv-title {
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 24px;
+  margin-bottom: 0;
+  color: #535353;
+}
+
+@media (max-width: 769px) {
+  .tv-brief .tv-brief__box .tv-brief__box-info .tv-title {
+    font-size: 13px;
+    line-height: 16px;
+  }
+}
+
+.tv-brief .tv-brief__box .tv-brief__description {
+  padding-left: 65px;
+}
+
+@media (max-width: 769px) {
+  .tv-brief .tv-brief__box .tv-brief__description {
+    padding-left: 50px;
+  }
+}
+
+.tv-brief .tv-brief__box .tv-brief__description p {
+  color: #535353;
+  font-size: 12px;
+  font-weight: normal;
+  line-height: 17px;
+}
+
+.tv-brief .tv-brief__banner {
+  margin-top: 0px;
+}
+
+.tv-brief .tv-brief__banner img {
+  width: 100%;
+  height: auto;
+}
+
+.tv-brief .tv-brief__banner img.tv-img-for-mobile {
+  display: none;
+}
+
+@media (max-width: 769px) {
+  .tv-brief .tv-brief__banner img {
+    display: none;
+  }
+  .tv-brief .tv-brief__banner img.tv-img-for-mobile {
+    display: block;
+  }
+}
+
+.channel-list {
+  margin-bottom: 17px;
+}
+
+.channel-list .channel-filter-section {
+  border-bottom: 1px solid #e8e8e8;
+  margin-bottom: 45px;
+}
+
+@media (max-width: 769px) {
+  .channel-list .channel-filter-section {
+    margin-bottom: 39px;
+  }
+}
+
+.channel-list .channel-filter-section .channel-list-title {
+  font-size: 14px;
+  font-weight: medium;
+  line-height: 19px;
+  color: #ed1b24;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+  padding: 10px 20px 12px;
+  position: relative;
+  margin-bottom: 0;
+}
+
+@media (max-width: 769px) {
+  .channel-list .channel-filter-section .channel-list-title {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+}
+
+.channel-list .channel-filter-section .channel-list-title:after {
+  content: "";
+  display: block;
+  height: 4px;
+  width: 100%;
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  border-radius: 10px;
+  background-color: #ed1b24;
+}
+
+@media (max-width: 769px) {
+  .channel-list .channel-filter-section .channel-list-title:after {
+    height: 3px;
+  }
+}
+
+.channel-list .channel-filter-section .channel-search-form {
+  position: relative;
+}
+
+.channel-list .channel-filter-section .channel-search-form .form-group {
+  position: relative;
+  width: 277px;
+  margin-left: auto;
+  margin-bottom: 0;
+  display: none;
+}
+
+@media (max-width: 769px) {
+  .channel-list .channel-filter-section .channel-search-form .form-group {
+    width: 220px;
+  }
+}
+
+.channel-list .channel-filter-section .channel-search-form .form-group::before {
+  content: "";
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/search-icon-ooredoo-one.svg") no-repeat center
+    center;
+  background-size: contain;
+  width: 17px;
+  height: 17px;
+  display: block;
+  position: absolute;
+  left: 15px;
+  top: calc(50% - 8.5px);
+}
+
+@media (max-width: 769px) {
+  .channel-list
+    .channel-filter-section
+    .channel-search-form
+    .form-group::before {
+    left: 11px;
+  }
+}
+
+.channel-list .channel-filter-section .channel-search-form .form-group input {
+  width: 277px;
+  height: 41px;
+  border-radius: 3px;
+  border: 1px solid #e0e0e0;
+  padding-left: 42px;
+  padding-right: 25px;
+}
+
+@media (max-width: 769px) {
+  .channel-list .channel-filter-section .channel-search-form .form-group input {
+    width: 220px;
+    padding-left: 35px;
+  }
+}
+
+.channel-list
+  .channel-filter-section
+  .channel-search-form
+  .form-group
+  input:focus {
+  box-shadow: none;
+}
+
+.channel-list
+  .channel-filter-section
+  .channel-search-form
+  button.toggle-search-form {
+  position: absolute;
+  right: 0;
+  top: 10px;
+  font-size: 12px;
+  font-weight: normal;
+  line-height: 17px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  width: 75px;
+  text-align: right;
+}
+
+.channel-list
+  .channel-filter-section
+  .channel-search-form
+  button.toggle-search-form:focus {
+  outline: 0;
+}
+
+.channel-list
+  .channel-filter-section
+  .channel-search-form
+  button.toggle-search-form::before {
+  content: "Search";
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/search-icon-ooredoo-one.svg") no-repeat left center;
+  background-size: contain;
+  width: 17px;
+  height: 17px;
+  margin-right: 5px;
+  font-size: 12px;
+  line-height: 17px;
+  width: 100%;
+}
+
+.channel-list
+  .channel-filter-section
+  .channel-search-form
+  button.toggle-search-form.close-icon {
+  width: auto;
+}
+
+.channel-list
+  .channel-filter-section
+  .channel-search-form
+  button.toggle-search-form.close-icon::before {
+  content: "";
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/assets/images/close-circle-icon.svg") no-repeat center center;
+  background-size: cover;
+  width: 10px;
+  height: 10px;
+  margin-top: 5px;
+}
+
+.channel-list .channel-list-wrapper .channel-box {
+  display: block;
+  width: 162px;
+  height: 134px;
+  border: 1px solid #e2e2e2;
+  margin-bottom: 11px;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.channel-list .channel-list-wrapper .channel-name {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 19px;
+  color: #4a4a4a;
+  margin-bottom: 5px;
+  text-align: center;
+}
+.channel-list .channel-list-wrapper .channel-number {
+  display: block;
+  width: max-content;
+  margin: auto;
+  color: #898989;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  background-color: rgba(255, 163, 0, 0.1);
+  border-radius: 5px;
+  padding: 1.5px 4.5px;
+  margin-bottom: 40px;
+}
+
+.channel-list .channel-list-wrapper a.channel-box img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+
+.tv-packs {
+  padding: 119px 0 65px;
+  box-shadow: 0px 35px 27px -31px #d3d3d3;
+  background-image: linear-gradient(#fff, #f1f0f5);
+}
+
+@media (max-width: 769px) {
+  .tv-packs {
+    padding-top: 30px;
+    padding-bottom: 25px;
+  }
+}
+
+.tv-packs .ooredoo-one__main-title {
+  margin-bottom: 90px;
+}
+
+@media (max-width: 769px) {
+  .tv-packs .ooredoo-one__main-title {
+    margin-bottom: 40px;
+  }
+}
+
+.tv-packs-section .tv-packs__box .tv-packs__box-icon,
+.ooredoo-device-power .tv-packs__box-icon {
+  margin-bottom: 13px;
+}
+
+.tv-packs-section .tv-packs__box .tv-packs__box-icon > img,
+.ooredoo-device-power .tv-packs__box-icon > img {
+  width: 40px;
+  height: 40px;
+  -o-object-fit: cover;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.tv-packs-section .tv-packs__box .tv-packs__box-title,
+.ooredoo-device-power .tv-packs__box-title {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+  color: #221e20;
+  margin-bottom: 2px;
+}
+
+.tv-packs-section .tv-packs__box .tv-packs__box-credits,
+.ooredoo-device-power .tv-packs__box-credits {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #989898;
+  margin-bottom: 10px;
+}
+
+.tv-packs-section .tv-packs__box .tv-packs__box-discover-action,
+.ooredoo-device-power .tv-packs__box-discover-action {
+  color: #ed1b24;
+  text-transform: uppercase;
+  font-size: 0;
+  margin-bottom: 40px;
+  display: inline-block;
+  position: relative;
+}
+
+.tv-packs-section .tv-packs__box .tv-packs__box-discover-action:after,
+.ooredoo-device-power .tv-packs__box-discover-action:after {
+  content: "DISCOVER";
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 17px;
+}
+
+.tv-packs-section .tv-packs__box .tv-packs__box-discover-action.active:after,
+.ooredoo-device-power .tv-packs__box-discover-action.active:after {
+  content: "HIDE";
+}
+
+@media (max-width: 769px) {
+  .tv-packs-section .tv-packs__box .tv-packs__box-discover-action,
+  .ooredoo-device-power .tv-packs__box-discover-action {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 9;
+  }
+  .tv-packs-section .tv-packs__box .tv-packs__box-discover-action:after,
+  .ooredoo-device-power .tv-packs__box-discover-action:after {
+    font-size: 0 !important;
+  }
+}
+
+.tv-packs-section .tv-packs__box .tv-information-box,
+.ooredoo-device-power .tv-information-box {
+  border: 1px solid #00000024;
+  background-color: #fff;
+  width: 100vw;
+  display: block;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 769px) {
+  .tv-packs-section .tv-packs__box .tv-information-box,
+  .ooredoo-device-power .tv-information-box {
+    position: relative;
+    z-index: 88;
+  }
+}
+
+.tv-packs-section .tv-packs__box .tv-information-box > .container,
+.ooredoo-device-power .tv-information-box > .container {
+  padding-top: 54px;
+  padding-bottom: 24px;
+}
+
+@media (min-width: 769px) {
+  .tv-packs-section
+    .tv-packs__box
+    .tv-information-box
+    > .container.ooredoo-one__container,
+  .ooredoo-device-power
+    .tv-information-box
+    > .container.ooredoo-one__container {
+    padding: 54px 60px 24px;
+  }
+  .tv-packs-section .tv-packs__box .tv-information-box,
+  .ooredoo-device-power .tv-information-box {
+    position: relative;
+    z-index: 88;
+  }
+}
+
+@media (max-width: 769px) {
+  .tv-packs-section .tv-packs__box .tv-information-box > .container,
+  .ooredoo-device-power .tv-information-box > .container {
+    padding-top: 27px;
+    padding-bottom: 33px;
+  }
+}
+
+.tv-packs-section .tv-packs__box .tv-information-box .tv-mobile-hide-button,
+.ooredoo-device-power .tv-information-box .tv-mobile-hide-button {
+  color: #ed1b24;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 16px;
+  text-transform: uppercase;
+  text-align: left;
+  display: inherit;
+  margin-bottom: 44px;
+}
+
+.tv-packs-section .tv-packs__box .tv-information-box .tv-summary .credit-label,
+.ooredoo-device-power .tv-information-box .tv-summary .credit-label {
+  color: #ed1b24;
+  background-color: rgba(237, 27, 36, 0.1);
+  border-radius: 5px;
+  display: inline-block;
+  padding: 5px 8px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  margin-bottom: 21px;
+}
+
+@media (max-width: 769px) {
+  .tv-packs-section
+    .tv-packs__box
+    .tv-information-box
+    .tv-summary
+    .credit-label,
+  .ooredoo-device-power .tv-information-box .tv-summary .credit-label {
+    font-size: 12px;
+    line-height: 17px;
+    margin-bottom: 13px;
+  }
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box
+  .tv-summary
+  .tv-information__title,
+.ooredoo-device-power .tv-information-box .tv-summary .tv-information__title {
+  color: #000;
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 31px;
+  margin-bottom: 27px;
+}
+
+@media (max-width: 769px) {
+  .tv-packs-section
+    .tv-packs__box
+    .tv-information-box
+    .tv-summary
+    .tv-information__title,
+  .ooredoo-device-power .tv-information-box .tv-summary .tv-information__title {
+    font-size: 20px;
+    line-height: 24px;
+    margin-bottom: 13px;
+    margin-bottom: 32px;
+  }
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box
+  .tv-summary
+  .tv-information__summary,
+.ooredoo-device-power .tv-information-box .tv-summary .tv-information__summary {
+  margin-bottom: 40px;
+}
+
+@media (max-width: 769px) {
+  .tv-packs-section
+    .tv-packs__box
+    .tv-information-box
+    .tv-summary
+    .tv-information__summary,
+  .ooredoo-device-power
+    .tv-information-box
+    .tv-summary
+    .tv-information__summary {
+    margin-bottom: 29px;
+  }
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box
+  .tv-summary
+  .tv-information__summary
+  p,
+.ooredoo-device-power
+  .tv-information-box
+  .tv-summary
+  .tv-information__summary
+  p {
+  color: #222222;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box
+  .tv-summary
+  .tv-information__learn-more,
+.ooredoo-device-power
+  .tv-information-box
+  .tv-summary
+  .tv-information__learn-more {
+  background-color: #ed1b24;
+  border-radius: 50px;
+  width: 203px;
+  display: inline-block;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 12px 30px;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 17px;
+  color: #fff;
+}
+
+@media (max-width: 769px) {
+  .tv-packs-section
+    .tv-packs__box
+    .tv-information-box
+    .tv-summary
+    .tv-information__learn-more,
+  .ooredoo-device-power
+    .tv-information-box
+    .tv-summary
+    .tv-information__learn-more {
+    margin-bottom: 62px;
+  }
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box
+  .tv-list
+  > .row
+  [class*="col"],
+.ooredoo-device-power .tv-information-box .tv-list > .row [class*="col"] {
+  padding: 0 8px !important;
+}
+
+.tv-packs-section .tv-packs__box .tv-information-box .tv-list .tv-list-box,
+.ooredoo-device-power .tv-information-box .tv-list .tv-list-box {
+  margin-bottom: 20px;
+}
+
+.tv-packs-section .tv-packs__box .tv-information-box .tv-list .tv-list-box a,
+.ooredoo-device-power .tv-information-box .tv-list .tv-list-box a {
+  display: inline-block;
+  margin-top: 7px;
+  color: #535353;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.tv-packs-section .tv-packs__box .tv-information-box .tv-list .tv-list__img,
+.ooredoo-device-power .tv-information-box .tv-list .tv-list__img {
+  display: block;
+  width: 100%;
+  height: 80px;
+  border: 1px solid #e2e2e2;
+  border-radius: 7px;
+  padding: 15px;
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box
+  .tv-list
+  .tv-list__img
+  > img,
+.ooredoo-device-power .tv-information-box .tv-list .tv-list__img > img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box
+  .tv-information-box__main-img,
+.ooredoo-device-power .tv-information-box .tv-information-box__main-img {
+  width: 365px;
+  height: 357px;
+  margin: auto;
+}
+
+@media (max-width: 769px) {
+  .tv-packs-section
+    .tv-packs__box
+    .tv-information-box
+    .tv-information-box__main-img,
+  .ooredoo-device-power .tv-information-box .tv-information-box__main-img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box
+  .tv-information-box__main-img
+  img,
+.ooredoo-device-power .tv-information-box .tv-information-box__main-img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+
+.tv-packs-section .tv-packs__box .tv-information-box.with-bg-gray,
+.ooredoo-device-power .tv-information-box.with-bg-gray {
+  background-color: #121212;
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box.with-bg-gray
+  .tv-summary
+  .credit-label,
+.ooredoo-device-power
+  .tv-information-box.with-bg-gray
+  .tv-summary
+  .credit-label {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box.with-bg-gray
+  .tv-summary
+  .tv-information__title,
+.ooredoo-device-power
+  .tv-information-box.with-bg-gray
+  .tv-summary
+  .tv-information__title {
+  color: #fff;
+}
+
+.tv-packs-section
+  .tv-packs__box
+  .tv-information-box.with-bg-gray
+  .tv-summary
+  .tv-information__summary
+  p,
+.ooredoo-device-power
+  .tv-information-box.with-bg-gray
+  .tv-summary
+  .tv-information__summary
+  p {
+  color: #fff;
+}
+
+.promotion-section {
+  padding: 96px 0;
+  background-color: #fafafa;
+}
+
+@media (max-width: 769px) {
+  .promotion-section {
+    padding: 125px 0 48px;
+    position: relative;
+  }
+}
+
+.promotion-section .main-titles {
+  position: relative;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 769px) {
+  .promotion-section .main-titles {
+    margin-bottom: 49px;
+    position: static;
+  }
+}
+
+.promotion-section .main-titles .ooredoo-one-link {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+.promotion-section .main-titles .ooredoo-one-link:after {
+  display: none;
+}
+
+@media (max-width: 769px) {
+  .promotion-section .main-titles .ooredoo-one-link {
+    position: absolute;
+    bottom: 0;
+    left: 3rem;
+  }
+}
+
+@media (max-width: 769px) {
+  .promotion-section .slick-slide {
+    margin-right: 23px;
+    padding: 0;
+  }
+}
+
+.promotion-section .promotion-card {
+  display: block;
+}
+
+.promotion-section .promotion-card img {
+  width: 246px;
+  height: 246px;
+  min-width: 246px;
+  min-height: 246px;
+  border-radius: 10px;
+}
+
+.tv-packs-section .tv-packs__box .tv-packs__box-discover-action.active:before,
+.ooredoo-device-power .tv-packs__box-discover-action.active:before,
+.ooredoo-device-power
+  .router-section
+  .router-info
+  .router-info__discover.active:before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  display: block;
+  background-color: #fff;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) rotate(-45deg);
+  border-top: 1px solid #00000024;
+  border-right: 1px solid #00000024;
+  z-index: 91;
+}
+.tv-packs-section .tv-packs__box .tv-packs__box-discover-action.active:before,
+.ooredoo-device-power .tv-packs__box-discover-action.active:before {
+  bottom: -51px;
+}
+.ooredoo-device-power
+  .router-section
+  .router-info
+  .router-info__discover.active:before {
+  bottom: -71px;
+}
+.tv-packs-section
+  .tv-packs__box
+  .tv-packs__box-discover-action.active.with-bg-gray:before,
+.ooredoo-device-power .tv-packs__box-discover-action.active.with-bg-gray:before,
+.ooredoo-device-power
+  .router-section
+  .router-info
+  .router-info__discover.active.with-bg-gray:before {
+  background-color: #121212;
+}
+.ooredoo-device-power .router-section + .tv-information-box {
+  margin-top: 40px;
+}
+@media (max-width: 769px) {
+  .tv-packs-section .tv-packs__box .tv-packs__box-discover-action.active:before, .ooredoo-device-power .tv-packs__box-discover-action.active:before,
+  .ooredoo-device-power
+    .router-section
+    .router-info
+    .router-info__discover.active:before {
+    display: none;
+  }
+  .tv-packs-section .tv-packs__box .tv-packs__box-credits,
+  .ooredoo-device-power .tv-packs__box-credits {
+    margin-bottom: 40px;
+  }
+}
+.ooredoo-entertainment
+  .tv-tabs.tv-packs-section
+  .tab-content
+  .tab-pane
+  .tab-to-discover-title {
+  margin-bottom: 31px !important;
+}
+
+@media (min-width: 992px) and (max-width: 1025px) {
+  .need-to-help-section .need-to-help__links {
+    display: block;
+    columns: 2 200px;
+    column-gap: 1rem;
+  }
+  .need-to-help-section .need-to-help__links li {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+.ooredoo-service {
+  background-color: #ffffff;
+  border-radius: 25px;
+  padding: 19px 10px;
+  height: 100%;
+}
+.ooredoo-services .ooredoo-service .ooredoo-service__details_text {
+  color: #5a5a5a;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: normal;
+  margin-top: 16px;
+}
+@media (max-width: 769px) {
+  .ooredoo-service {
+    display: flex;
+    padding: 13px 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    height: auto;
+  }
+  .ooredoo-services > .row > [class*="col"] {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .ooredoo-services .ooredoo-service .ooredoo-service__img {
+    margin: 0;
+    margin-right: 10px;
+  }
+  .ooredoo-services .ooredoo-service .ooredoo-service__img img {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+  }
+  .ooredoo-services .ooredoo-service .ooredoo-service__details_text {
+    font-size: 11px;
+    line-height: 15px;
+    margin-top: 6px;
+    text-align: initial;
+  }
+  .ooredoo-services .ooredoo-service .ooredoo-service__title {
+    font-weight: 600;
+    max-width: 100%;
+    margin: 0;
+    text-align: initial;
+  }
+  .ooredoo-credits-cards .ooredoo-credits-card {
+    height: auto;
+    margin-bottom: 17px;
+  }
+}
+
+.how-to-manage-credit__icon-btn {
+  background: none;
+  border: none;
+  margin-top: 34px;
+}
+@media (max-width: 769px) {
+  .how-to-manage-credit__icon-btn {
+    margin-top: 60px;
+    margin-bottom: 34px;
+  }
+}
+.how-to-manage-credit__icon-btn:focus,
+.how-to-manage-credit__icon-btn:active,
+.how-to-manage-credit__icon-btn:hover {
+  background: none !important;
+  box-shadow: none !important;
+}
+.how-to-manage-credit__modal .modal-dialog {
+  max-width: 700px;
+}
+.how-to-manage-credit__modal .modal-content {
+  background: none;
+  border: none;
+}
+.how-to-manage-credit__modal .modal-header {
+  border: none;
+}
+.how-to-manage-credit__modal .close {
+  opacity: 1;
+}
+.how-to-manage-credit__modal .close span {
+  color: #fff;
+}
+@media (max-width: 769px) {
+  .how-to-manage-credit__modal iframe {
+    width: 100%;
+  }
+}
+.how-to-manage-credit__modal video {
+  width: 100%;
+}
+.how-to-manage-credit {
+  display: flex;
+  align-items: center;
+}
+.how-to-manage-credit .how-to-manage-credit__icon {
+  width: 44px;
+  height: 31px;
+}
+.how-to-manage-credit .how-to-manage-credit__icon > img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+.how-to-manage-credit .how-to-manage-credit__text {
+  text-align: initial;
+  margin-left: 14px;
+}
+.how-to-manage-credit .how-to-manage-credit__text h5 {
+  color: #ed1b24;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 17px;
+  margin-bottom: 0;
+  text-transform: initial;
+}
+.how-to-manage-credit .how-to-manage-credit__text h4 {
+  color: #000;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 19px;
+  margin-bottom: 0;
+  text-transform: initial;
+}
+.how-to-manage-credit__icon-btn.btn-primary:not(:disabled):not(.disabled).active,
+.how-to-manage-credit__icon-btn.btn-primary:not(:disabled):not(.disabled):active {
+  background: none !important;
+  border: none !important;
+}
+.how-do-i-get-it-modal .modal-dialog {
+  max-width: 700px;
+}
+.how-do-i-get-it-modal .modal-content {
+  background: none;
+  border: none;
+}
+.how-do-i-get-it-modal .modal-header {
+  border: none;
+}
+.how-do-i-get-it-modal .close {
+  opacity: 1;
+}
+.how-do-i-get-it-modal .close span {
+  color: #fff;
+  font-size: 1.5rem;
+}
+@media (max-width: 769px) {
+  .how-do-i-get-it-modal iframe {
+    width: 100%;
+  }
+}
+.how-do-i-get-it-modal video {
+  width: 100%;
+}
+.how-do-i-get-it-modal .modal-body {
+  background-color: #fff;
+}
+.router-device-liability {
+  color: #3e3e3e;
+  text-align: center;
+  padding-top: 19px;
+  font-size: 12px;
+  font-style: italic;
+}
+.modal.show .modal-dialog {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(100% - 3.5rem);
+}
+
+/* Hero banner style */
+.container.ooredoo-one__banner-container {
+  max-width: calc(100vw - 190px);
+  padding: 0px;
+}
+
+@media (max-width: 769px) {
+  .container.ooredoo-one__banner-container {
+    padding: 0 15px;
+    max-width: 100%;
+  }
+}
+
+.ooredoo-one-banner img {
+  width: 100%;
+  height: 100%;
+  -webkit-object-fit: cover;
+  -moz-object-fit: cover;
+  -ms-object-fit: cover;
+  -o-object-fit: cover;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.ooredoo-one-top-area:first-of-type {
+  margin-bottom: 25px;
+}
+@media (max-width: 769px) {
+  .ooredoo-one-top-area:first-of-type {
+    margin-bottom: 10px;
+  }
+}
+.h1.tv-information__title a {
+  color: inherit;
+}
+
+/* START :: NEW CHANGES */
+.ooredoo-one-plans__desc {
+  width: 649px;
+  margin: 0 auto 90px;
+  font: normal normal normal 14px/20px "Noto Sans", sans-serif, Helvetica;
+  margin-top: 18px;
+}
+@media (max-width: 769px) {
+  .ooredoo-one-plans__desc {
+    width: 100%;
+    margin-bottom: 115px;
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 769px) {
+  .ooredoo-one-plans .main-titles {
+    padding: 0 5px;
+  }
+}
+
+.ooredoo1-offer-cards {
+  max-width: 846px;
+  margin: auto;
+}
+@media (max-width: 769px) {
+  .ooredoo1-offer-cards {
+    width: 100%;
+  }
+  .ooredoo1-offer-cards > div {
+    padding: 0;
+  }
+  .ooredoo1-offer-cards > div:last-child .ooredoo1-offer-card {
+    margin-bottom: 58px !important;
+  }
+}
+
+.ooredoo1-offer-card {
+  background-color: #ffffff;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 10px;
+  padding: 49px 18px 20px;
+  position: relative;
+  width: 393px;
+  min-height: 274px;
+  margin-bottom: 89px;
+}
+@media (max-width: 769px) {
+  .ooredoo1-offer-card {
+    width: 100%;
+    min-height: 272px;
+    margin-bottom: 78px;
+  }
+  .ooredoo1-offer-card:not(.best-saller-card) {
+    padding-top: 26px;
+  }
+}
+.ooredoo1-offer-card .exclusive-label,
+.ooredoo1-offer-card .best-saller-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ooredoo1-offer-card .exclusive-label {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 320px;
+  height: 40px;
+  background-color: #ed1c24;
+  border-radius: 12px 12px 0px 0px;
+  font: normal normal 900 16px/20px "Rubik";
+  color: #ffffff;
+}
+.ooredoo1-offer-card .best-saller-label {
+  width: 120px;
+  height: 26px;
+  position: absolute;
+  left: 18px;
+  top: 16px;
+  background-color: #ffe886;
+  font: normal normal normal 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #3e3e3e;
+  border-radius: 7px;
+}
+
+.ooredoo1-offer-card__main-info {
+  margin-bottom: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mbps-and-credits .mbps-title {
+  font: normal normal 900 18px/22px "Rubik";
+  color: #221e20;
+  margin-bottom: 3px;
+}
+
+.mbps-and-credits .credits-title {
+  font: normal normal 900 16px/20px "Rubik";
+  color: #575757;
+  margin-bottom: 0;
+}
+
+.price-per-month {
+  text-align: right;
+}
+.price-per-month .qr-price {
+  font: normal normal 900 18px/17px "Rubik";
+  color: #ee1b25;
+  margin-bottom: 3px;
+}
+.price-per-month .per-month-label {
+  font: normal normal normal 12px/17px "Noto Sans", sans-serif, Helvetica;
+  color: #575757;
+  margin-bottom: 0;
+}
+
+.options-included {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 7px;
+}
+
+.options-included__item {
+  font: normal normal 900 16px/20px "Rubik";
+  color: #5f5f5f;
+  display: inline-flex;
+  align-items: center;
+}
+.options-included__item img {
+  width: 16px;
+  height: auto;
+  margin-left: 5px;
+}
+
+.options-included__label {
+  font: normal normal normal 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #575757;
+}
+
+.terms-n-conditions {
+  text-align: right;
+  margin-top: 8px;
+}
+
+.terms-n-conditions__label {
+  font: normal normal normal 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #575757 !important;
+  text-decoration: underline !important;
+}
+.terms-n-conditions__label:hover {
+  text-decoration: underline !important;
+}
+
+.ooredoo1-order-now {
+  margin-top: 22px;
+}
+
+.ooredoo1-order-now__link {
+  background-color: #ffffff;
+  border: 1px solid #ee1b25;
+  width: 127px;
+  height: 39px;
+  margin: auto;
+  border-radius: 50px;
+  font: normal normal 900 13px/16px "Rubik";
+  color: #ee1b25;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+}
+.ooredoo1-order-now__link:hover {
+  color: #fff;
+  background-color: #ee1b25;
+}
+
+.exclusive-big-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3dd;
+  border-radius: 6px;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+  min-width: 354px;
+  height: 30px;
+  font: italic normal normal 14px/29px "Noto Sans", sans-serif, Helvetica !important;
+  color: #3e3e3e;
+  margin: 12px auto 0;
+  padding: 0 10px;
+}
+@media (max-width: 769px) {
+  .exclusive-big-label {
+    margin-top: 9px;
+    min-width: initial;
+    max-width: 354px;
+    padding: 0 10px;
+    font-size: 13px !important;
+  }
+}
+
+/* Exclusive Benefits */
+
+/*
+.exclusive-benefits {
+  background-color: #f9f9f9;
+  padding: 15px 20px 0px;
+  margin: 15px -18px 0;
+}
+.exclusive-benefits .initial-icons {
+  flex-wrap: wrap;
+  height: 64px;
+  overflow: auto;
+}
+.exclusive-benefits .initial-icons__icon {
+  font: normal normal normal 10px/15px "Noto Sans", sans-serif, Helvetica;
+  color: #333f48;
+  flex: 0 0 83px;
+  max-width: 83px;
+  margin-bottom: 10px;
+}
+.exclusive-benefits .initial-icons__icon img {
+  width: 30px;
+  height: 30px;
+  display: inline-block;
+  margin-bottom: 6px;
+  border-radius: 5px;
+}
+.exclusive-benefits .initial-icons__icon span {
+  display: block;
+}
+
+.exclusive-benefits__titles {
+  margin-bottom: 15px;
+}
+.exclusive-benefits__titles h5 {
+  font: normal normal 900 12px/17px "Rubik";
+  color: #221e20;
+  margin: 0;
+}
+.exclusive-benefits__titles span {
+  font: normal normal normal 12px/15px "Noto Sans", sans-serif, Helvetica;
+  color: #221e20 !important;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+.exclusive-benefits__titles span i {
+  font-size: 14px;
+  margin-left: 6px;
+}
+*/
+.expanded-ooredoo1-content {
+  display: none;
+}
+.expanded-ooredoo1-content > p {
+  font: normal normal 900 12px/15px "Rubik";
+  color: #575757;
+  margin-bottom: 14px;
+}
+
+.described-ooredoo1-icons {
+  padding-bottom: 14px;
+}
+.described-ooredoo1-icons > a:not(:last-child) {
+  margin-bottom: 14px;
+}
+.described-ooredoo1-icons img {
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+}
+
+.described-ooredoo1-icons__content {
+  margin-left: 15px;
+  margin-top: -4px;
+}
+.described-ooredoo1-icons__content > span {
+  font: normal normal normal 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #221e20;
+  margin-bottom: 4px;
+}
+.described-ooredoo1-icons__content > p {
+  font: normal normal normal 12px/17px "Noto Sans", sans-serif, Helvetica;
+  color: #575757;
+  margin: 0;
+}
+.entertainment-benefits {
+  margin-top: 7px;
+}
+.entertainment-benefits > span {
+  font: normal normal 900 16px/20px "Rubik";
+  color: #5F5F5F;
+}
+.entertainment-benefits > a {
+  font: normal normal normal 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #575757 !important;
+  text-decoration: underline !important;
+}
+[dir=rtl] .slick-prev {
+  left: 25px;
+  right: auto;
+}
+/* END :: NEW CHANGES */
+
+
+.price-per-month .qr-price-strike {
+  font-size: 14px;
+  text-decoration: line-through;
+  font-family: 'Noto Sans';
+  color: #000;
+}
+.terms-n-conditions__text {
+  font: normal normal normal 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #575757;
+}
+
+/* START New Device Section */
+
+.power-devices-tabs {
+  border-bottom: 2px solid #E8E8E8;
+  width: 434px;
+  margin: 10px auto 40px;
+  display: flex;
+  justify-content: space-between;
+}
+@media (max-width: 768px) {
+  .power-devices-tabs {
+      width: 100%;
+      max-width: 434px
+  }
+}
+.power-devices-tabs li button {
+  font: normal normal 600 15px/20px "Noto Sans";
+  color: #ED1B24;
+  background: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  outline: 0 !important;
+  border-bottom: 3px solid transparent !important;
+  width: 177px;
+  color: #363636;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .power-devices-tabs li {
+      width: 50%;
+  }
+  .power-devices-tabs li button {
+      width: 100%;
+      max-width: 177px;
+  }
+}
+.power-devices-tabs li button.active {
+  border-color: #ED1C24 !important;
+  color: #ED1B24 !important;
+}
+
+/* END New Device Section */

@@ -1,0 +1,20 @@
+   
+    <script>
+        (function(d,t) {
+          var BASE_URL="https://hub.helpify.in";
+          var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+          g.src=BASE_URL+"/packs/js/sdk.js";
+          g.defer = true;
+          g.async = true;
+          s.parentNode.insertBefore(g,s);
+          g.onload=function(){
+            window.chatwootSDK.run({
+              websiteToken: '1opUWSQtE7j9iU89Bw5fWFfZ',
+              baseUrl: BASE_URL,
+              colorScheme: 'dark',
+              user: {email:'mayank@datavate.in'}
+            })
+          }
+        })(document,"script");
+      </script>
+      

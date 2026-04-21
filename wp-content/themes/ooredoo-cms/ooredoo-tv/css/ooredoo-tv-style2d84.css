@@ -1,0 +1,2109 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F9F9F9 !important;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+.link-with-arrow {
+  color: #ed1b24;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Noto Sans", sans-serif, Helvetica;
+  line-height: 17px;
+}
+
+@media (max-width: 820px) {
+  .link-with-arrow {
+    font-size: 12px;
+  }
+}
+
+.link-with-arrow::after {
+  content: "";
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/ooredoo-tv/images/Open CTA Arrow.svg") no-repeat center center;
+  background-size: cover;
+  width: 25px;
+  height: 8px;
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.link-with-arrow:hover {
+  color: #ed1b24;
+  text-decoration: none;
+}
+
+.smooth-move {
+  transition: all 0.5s ease-in-out;
+}
+.ooredoo-tv-wrappeer {
+  padding-top: 30px;
+}
+.tv-main-banner img {
+  max-width: 100%;
+  width: 100%;
+}
+.tv-main-banner .container {
+  max-width: 1366px;
+}
+
+@media (max-width: 820px) {
+  .tv-main-banner .container {
+    padding: 0;
+  }
+}
+
+.user-trails {
+  padding: 50px 0 92px;
+}
+
+@media (max-width: 820px) {
+  .user-trails {
+    padding: 25px 0;
+  }
+}
+
+.user-trails__main-title {
+  font: normal normal bold 30px/36px "Rubik", sans-serif;
+  color: #221e20;
+  margin: 0 0 5px;
+}
+
+@media (max-width: 820px) {
+  .user-trails__main-title {
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+
+.user-trails__main-desc {
+  font: normal normal normal 18px/22px "Rubik", sans-serif;
+  color: #727272;
+  margin-bottom: 50px;
+}
+
+@media (max-width: 820px) {
+  .user-trails__main-desc {
+    font-size: 16px;
+    line-height: 19px;
+    margin-bottom: 25px;
+  }
+}
+
+.user-trails__card {
+  background-color: #ffffff;
+  box-shadow: 0px 3px 50px #0000000d;
+  border-radius: 10px;
+  height: 240px;
+  padding: 40px 20px 20px;
+}
+
+@media (max-width: 820px) {
+  .user-trails__card {
+    margin-bottom: 20px;
+  }
+}
+
+.user-trails__icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ed1c24;
+}
+
+.user-trails__icon img {
+  max-width: 32px;
+  height: auto;
+}
+
+.user-trails__title {
+  font: normal normal bold 22px/27px "Rubik", sans-serif;
+  color: #212121;
+  margin: 0 0 10px;
+}
+
+@media (max-width: 820px) {
+  .user-trails__title {
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+
+.user-trails__desc {
+  font: normal normal normal 18px/24px "Noto Sans", sans-serif, Helvetica;
+  color: #221e20;
+  margin: 0;
+}
+
+@media (max-width: 820px) {
+  .user-trails__desc {
+    font-size: 16px;
+    line-height: 22px;
+  }
+}
+
+.customer-registeration {
+  margin: 50px 0 0;
+}
+
+.customer-registeration .container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 50px 0;
+}
+
+@media (max-width: 820px) {
+  .customer-registeration .container {
+    padding: 50px 15px;
+  }
+}
+
+@media (max-width: 820px) {
+  .customer-registeration {
+    margin: 25px 0;
+    padding: 25px 0;
+  }
+}
+
+.customer-registeration__desc {
+  font: normal normal normal 18px/22px "Rubik", sans-serif;
+  color: #221e20;
+  margin: 0 auto 30px;
+  max-width: 686px;
+}
+
+@media (max-width: 820px) {
+  .customer-registeration__desc {
+    font-size: 14px;
+    line-height: 18px;
+    width: 80%;
+  }
+}
+
+.customer-registeration .nav-tabs {
+  border: none;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+  margin: 0 auto 50px;
+  background-color: #f9f9f9;
+  border-radius: 30px;
+  padding: 5px;
+  height: 50px;
+}
+
+@media (max-width: 820px) {
+  .customer-registeration .nav-tabs {
+    margin-bottom: 41px;
+    max-width: 100%;
+  }
+}
+
+.customer-registeration .nav-item:not(:last-child) .nav-link {
+  margin-right: 7px;
+}
+
+.customer-registeration .nav-link {
+  border: none;
+  min-width: 164px;
+  text-align: center;
+  border-radius: 30px !important;
+  font: normal normal 600 14px/17px "Rubik", sans-serif;
+  color: #221e20;
+  transition: all 0.3s ease-in-out;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.customer-registeration .nav-link.active,
+.customer-registeration .nav-link:hover {
+  color: #ed1c24;
+  background-color: #ffffff;
+}
+
+@media (max-width: 820px) {
+  .customer-registeration__form {
+    flex-direction: column;
+  }
+}
+
+.customer-registeration__form .form-group {
+  position: relative;
+  margin: 0;
+}
+
+@media (max-width: 820px) {
+  .customer-registeration__form .form-group {
+    width: 100%;
+  }
+}
+
+.customer-registeration__form .form-group:not(:last-child) {
+  margin-right: 25px;
+}
+
+@media (max-width: 820px) {
+  .customer-registeration__form .form-group:not(:last-child) {
+    margin: 0 0 28px;
+  }
+}
+
+.customer-registeration__form .form-group label {
+  font: normal normal normal 13px/18px "Noto Sans", sans-serif, Helvetica;
+  color: #898989;
+  background-color: #ffffff;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+  position: absolute;
+  left: 15px;
+  top: -13px;
+  margin: 0;
+  padding: 3px 7px;
+}
+
+.customer-registeration__form .form-group .form-control {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  width: 335px;
+  height: 50px;
+  font: normal normal normal 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #221e20;
+  box-shadow: none;
+}
+
+@media (max-width: 820px) {
+  .customer-registeration__form .form-group .form-control {
+    width: 100%;
+  }
+}
+
+.customer-registeration__form .form-group .form-submit {
+  background-color: #ed1c24;
+  border-radius: 25px;
+  width: 144px;
+  height: 48px;
+  font: normal normal 600 16px/19px "Rubik", sans-serif;
+  color: #ffffff;
+  border: none;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+@media (max-width: 820px) {
+  .customer-registeration__form .form-group .form-submit {
+    width: 100%;
+  }
+}
+
+.quick-tutorials {
+  padding: 60px 0;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials {
+    margin-top: 25px;
+    padding: 42px 0 50px;
+  }
+}
+
+.quick-tutorials .container {
+  padding: 0;
+}
+
+@media (min-width: 992px) and (max-width: 1025px) {
+  .quick-tutorials .container .row {
+    margin: 0;
+  }
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials .container {
+    padding: 0 15px;
+  }
+
+  .quick-tutorials .container .row .slick-slide {
+    flex: 0 0 312px;
+    max-width: 312px;
+  }
+  .quick-tutorials .container .row .slick-slide > div,
+  .quick-tutorials .container .row .slick-slide > div > .nav-item {
+    height: 100%;
+  }
+  .quick-tutorials .container .row .slick-slide > div > .nav-item {
+    padding: 0;
+  }
+
+  .quick-tutorials .container .slick-track {
+    display: flex !important;
+    padding-bottom: 30px;
+  }
+
+  .quick-tutorials .container .slick-slide {
+    height: inherit !important;
+  }
+}
+
+.quick-tutorials .nav-tabs {
+  border: none;
+}
+
+.quick-tutorials .nav-tabs .nav-link {
+  border: none !important;
+}
+
+.quick-tutorials .nav-tabs .nav-link.active {
+  color: #221e20 !important;
+}
+
+.quick-tutorials__main-title {
+  font: normal normal 600 30px/36px "Rubik", sans-serif;
+  color: #221e20;
+  text-align: center;
+  margin-bottom: 44px;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__main-title {
+    font-size: 20px;
+    line-height: 24px;
+    margin-bottom: 34px;
+  }
+}
+
+.quick-tutorials__card {
+  background-color: #ffffff;
+  box-shadow: 0px 1px 40px #0000000d;
+  border-radius: 10px;
+  height: 100%;
+  padding-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__card {
+    padding-bottom: 16px;
+  }
+}
+
+.quick-tutorials__image {
+  width: 100%;
+  height: 150px;
+  margin-bottom: 30px;
+}
+
+.quick-tutorials__image img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.quick-tutorials__title,
+.quick-tutorials__desc {
+  padding: 0 10px;
+}
+
+.quick-tutorials__title {
+  font: normal normal 600 18px/22px "Rubik", sans-serif;
+  color: #221e20;
+  margin: 0 0 10px;
+}
+
+.quick-tutorials__desc {
+  font: normal normal normal 14px/21px "Noto Sans", sans-serif, Helvetica;
+  color: #221e20;
+  margin-bottom: 7px;
+}
+
+.quick-tutorials__cta {
+  font: normal normal 600 14px/17px "Rubik", sans-serif;
+  color: #ed1c24 !important;
+  margin-top: auto;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.quick-tutorials__cta::after {
+  content: "";
+  width: 11px;
+  height: 6px;
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/ooredoo-tv/images/red-chevron-down.svg") no-repeat center center;
+  background-size: contain;
+  margin-left: 6px;
+  display: inline-block;
+  transition: all 0.3s ease-in-out;
+}
+
+.quick-tutorials__cta.active::after {
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/ooredoo-tv/images/dark-chevron-down.svg") no-repeat center center;
+  background-size: contain;
+  transform: rotate(-360deg);
+}
+
+.quick-tutorials__cta.active::before {
+  content: "";
+  width: 100%;
+  height: 30px;
+  background-color: #fff;
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -24px;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__cta.active::before {
+    height: 76px;
+    bottom: -58px;
+  }
+}
+
+.quick-tutorials__tab-content {
+  background-color: #ffffff;
+  box-shadow: 0px 1px 40px #0000000d;
+  border-radius: 10px;
+  margin-top: 20px;
+  padding: 40px 30px;
+  display: none;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__tab-content {
+    margin-top: -29px;
+    padding: 30px 5px;
+  }
+}
+
+.quick-tutorials__tab-content .nav-tabs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 43px;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__tab-content .nav-tabs {
+    margin-bottom: 28px;
+  }
+}
+
+.quick-tutorials__tab-content .nav-item:not(:last-child) {
+  margin-right: 20px;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__tab-content .nav-item:not(:last-child) {
+    margin-right: 2px;
+  }
+}
+
+.quick-tutorials__tab-content .nav-item .nav-link {
+  width: 172px;
+  height: 40px;
+  background-color: #ffffff;
+  border: 1px solid #ed1c24 !important;
+  border-radius: 20px;
+  font: normal normal 600 14px/17px "Rubik", sans-serif;
+  color: #ed1c24;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__tab-content .nav-item .nav-link {
+    font-size: 11px;
+    line-height: 14px;
+    height: 34px;
+    width: auto;
+    padding: 10px 8px;
+  }
+}
+
+.quick-tutorials__tab-content .nav-item .nav-link.active {
+  background-color: #ed1c24;
+  color: #ffffff !important;
+}
+
+.quick-tutorials__video {
+  max-width: 483px;
+  margin: auto;
+}
+
+.quick-tutorials__video iframe {
+  width: 100%;
+  height: 250px;
+  border-radius: 10px;
+}
+
+.quick-tutorials__video p {
+  margin: 14px 0 0;
+  font: normal normal normal 16px/19px "Rubik", sans-serif;
+  color: #221e20;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__video p {
+    margin-top: 8px;
+  }
+}
+
+.quick-tutorials__tab-info h3 {
+  font: normal normal 600 23px/28px "Rubik", sans-serif;
+  color: #221e20;
+  margin: 0 0 20px;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__tab-info h3 {
+    margin: 22px 0 25px;
+    font-size: 20px;
+    line-height: 24px;
+  }
+}
+
+.quick-tutorials__tab-info h3 span {
+  color: #ed1c24;
+}
+
+.quick-tutorials__tab-info ul {
+  margin: 0;
+}
+
+.quick-tutorials__tab-info ul li {
+  font: normal normal normal 16px/20px "Noto Sans", sans-serif, Helvetica;
+  color: #221e20;
+  display: flex;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__tab-info ul li {
+    font-size: 14px;
+    line-height: 16px;
+  }
+}
+
+.quick-tutorials__tab-info ul li:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 820px) {
+  .quick-tutorials__tab-info ul li:not(:last-child) {
+    margin-bottom: 17px;
+  }
+}
+
+.quick-tutorials__tab-info ul li:not(:last-child)::before {
+  content: "";
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/ooredoo-tv/images/red-check-mark.svg") no-repeat center center;
+  background-size: contain;
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  min-height: 20px;
+  display: inline-block;
+  margin-right: 15px;
+}
+
+.quick-tutorials__tab-info ul li:last-child {
+  padding-left: 35px;
+}
+
+.ooredoo-entertainment {
+  background-color: #fff;
+  padding-top: 50px;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment {
+    padding-top: 0;
+  }
+}
+
+.ooredoo-entertainment .container {
+  background-color: #f9f9f9;
+  border-radius: 17px;
+  padding: 0;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment .container {
+    padding: 0 15px;
+  }
+}
+
+.ooredoo-entertainment__info {
+  background-color: #221e20;
+  padding: 28px 0;
+  border-radius: 17px 17px 0 0;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment__info {
+    padding: 27px 9px 15px;
+  }
+}
+
+.ooredoo-entertainment__title {
+  font: normal normal 600 20px/24px "Rubik", sans-serif;
+  color: #ffffff;
+  margin: 0 0 2px;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment__title {
+    font-size: 16px;
+    line-height: 19px;
+  }
+}
+
+.ooredoo-entertainment__desc {
+  font: normal normal normal 14px/21px "Noto Sans", sans-serif, Helvetica;
+  color: #ffffff;
+  margin: 0;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment__desc {
+    line-height: 18px;
+  }
+}
+
+.ooredoo-entertainment__tabs {
+  background-color: #EEEEEE;
+  height: 50px;
+}
+
+.ooredoo-entertainment__tabs .nav-tabs {
+  border: none;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment__tabs .nav-tabs {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+}
+
+.ooredoo-entertainment__tab-label {
+  border-right: 1px solid #e0e0e0;
+  padding-right: 50px;
+  margin-right: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment__tab-label {
+    margin-right: 20px;
+    min-width: 145px;
+    padding: 0;
+  }
+}
+
+.ooredoo-entertainment__tab-label,
+.ooredoo-entertainment .nav-link {
+  font: normal normal normal 14px/21px "Noto Sans", sans-serif, Helvetica;
+  color: #221e20;
+}
+
+@media (max-width: 820px) {
+
+  .ooredoo-entertainment__tab-label,
+  .ooredoo-entertainment .nav-link {
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+  }
+}
+
+.ooredoo-entertainment .nav-item:not(:last-child) {
+  margin-right: 30px;
+}
+
+.ooredoo-entertainment .nav-link {
+  border: none !important;
+  background: none;
+  padding: 11px 0;
+  transition: all 0.3s ease-in-out;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ooredoo-entertainment .nav-link.active,
+.ooredoo-entertainment .nav-link:hover {
+  color: #ed1c24;
+  background: none !important;
+}
+
+.ooredoo-entertainment .tab-content {
+  padding: 36px 24px 8px;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment .tab-content {
+    padding: 26px 20px 80px;
+  }
+}
+
+@media (max-width: 767px) {
+  .ooredoo-entertainment .tab-content .row>div:not(:first-child) {
+    margin-top: 30px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1025px) {
+  .ooredoo-entertainment .tab-content .row>div {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+.ooredoo-entertainment__tab-title {
+  font: normal normal normal 18px/22px "Rubik", sans-serif;
+  color: #221e20;
+  margin: 0 0 20px;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment__tab-title {
+    font-size: 16px;
+    margin-bottom: 29px;
+  }
+}
+
+.ooredoo-entertainment__card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 23px 10px 10px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment__card {
+    margin-bottom: 14px;
+  }
+}
+
+.ooredoo-entertainment__card-title {
+  font: normal normal 600 20px/24px "Rubik", sans-serif;
+  color: #221e20;
+  margin: 0;
+}
+
+.ooredoo-entertainment__card-credits {
+  font: normal normal bold 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #0053B6;
+  margin-bottom: 0;
+  background-color: #F4F4F4;
+  border-radius: 30px;
+  padding: 3px 12px;
+  display: inline-block;
+}
+
+.ooredoo-entertainment__card .channels-list {
+  margin-bottom: 0;
+}
+
+.ooredoo-entertainment__card .channels-list li img {
+  width: 41px;
+  height: 41px;
+  min-width: 41px;
+  min-height: 41px;
+  border-radius: 50%;
+}
+
+.ooredoo-entertainment__card .shows-list {
+  margin: 0;
+}
+
+.ooredoo-entertainment__card .shows-list li:not(:last-child) {
+  margin-right: 16px;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-entertainment__card .shows-list li:not(:last-child) {
+    margin-right: 14px;
+  }
+}
+
+.ooredoo-entertainment__card .shows-list li img {
+  width: 90px;
+  height: 140px;
+  border-radius: 10px;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+
+.ooredoo-entertainment__cta a {
+  text-decoration: underline !important;
+  font: normal normal normal 14px/17px "Rubik", sans-serif;
+  color: #ed1c24;
+}
+.ooredoo-entertainment__cta a:hover {
+  text-decoration: underline !important;
+}
+@media (min-width: 768px) and (max-width: 1025px) {
+  .ooredoo-entertainment__cta {
+    margin-bottom: 30px;
+  }
+}
+
+.help-and-contact {
+  background-color: #fff;
+  overflow: hidden;
+}
+
+.help-and-contact .quick-links {
+  height: 100%;
+  padding: 70px 0;
+}
+
+@media (max-width: 820px) {
+  .help-and-contact .quick-links {
+    padding: 50px 0 15px;
+  }
+}
+
+.help-and-contact .quick-links-wrapper {
+  border-right: 1px solid #e3e3e3;
+}
+
+@media (max-width: 820px) {
+  .help-and-contact .quick-links-wrapper {
+    border: none;
+    border-bottom: 1px solid #e3e3e3;
+  }
+}
+
+.quick-links__title {
+  font: normal normal bold 30px/36px "Rubik", sans-serif;
+  color: #221e20;
+  margin: 0 0 5px;
+}
+
+@media (max-width: 820px) {
+  .quick-links__title {
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 10px;
+  }
+}
+
+.quick-links__desc {
+  font: normal normal normal 14px/21px "Noto Sans", sans-serif, Helvetica;
+  color: #221e20;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 820px) {
+  .quick-links__desc {
+    line-height: 19px;
+    margin-bottom: 15px;
+    max-width: 318px;
+  }
+}
+
+.quick-links__list {
+  margin: 0;
+}
+
+.quick-links__list li {
+  background-color: #fffafb;
+  border: 1px solid #ed1c2480;
+  border-radius: 29px;
+  margin-bottom: 15px;
+  height: 47px;
+}
+
+@media (max-width: 820px) {
+  .quick-links__list li {
+    height: 36px;
+    margin-bottom: 10px;
+  }
+}
+
+.quick-links__list li:not(:last-child) {
+  margin-right: 12px;
+}
+
+@media (max-width: 820px) {
+  .quick-links__list li:not(:last-child) {
+    margin-right: 10px;
+  }
+}
+
+.quick-links__list li a {
+  font: normal normal 600 14px/17px "Rubik", sans-serif;
+  color: #ed1c24;
+  width: 100%;
+  height: 100%;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none !important;
+  text-align: center;
+}
+
+@media (max-width: 820px) {
+  .quick-links__list li a {
+    font-size: 12px;
+    line-height: 14px;
+  }
+}
+
+.contact-ooredoo {
+  padding: 70px 0;
+  position: relative;
+  padding-left: 25px;
+}
+
+@media (max-width: 820px) {
+  .contact-ooredoo {
+    padding: 20px 0 0;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1025px) {
+  .contact-ooredoo {
+    padding-left: 0;
+  }
+}
+
+.contact-ooredoo__title {
+  font: normal normal bold 30px/36px "Rubik", sans-serif;
+  color: #221e20;
+  margin: 0 0 5px;
+}
+
+@media (max-width: 820px) {
+  .contact-ooredoo__title {
+    font-size: 18px;
+    line-height: 21px;
+    margin-bottom: 10px;
+  }
+}
+
+.contact-ooredoo__desc {
+  font: normal normal normal 14px/31px "Noto Sans", sans-serif, Helvetica;
+  color: #666666;
+  margin-bottom: 25px;
+}
+
+@media (max-width: 820px) {
+  .contact-ooredoo__desc {
+    font-size: 14px;
+    line-height: 17px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 820px) {
+  .contact-ooredoo__boxes {
+    flex-wrap: nowrap !important;
+  }
+}
+
+.contact-ooredoo__box {
+  background-color: #fffafb;
+  border-radius: 10px;
+  width: 120px;
+  height: 180px;
+  text-align: center;
+}
+
+@media (max-width: 820px) {
+  .contact-ooredoo__box {
+    width: 86px;
+    height: 126px;
+    background-color: #ffffff;
+    box-shadow: 0px 10px 30px #00000014;
+    border-radius: 6px;
+    margin-bottom: 25px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1025px) {
+  .contact-ooredoo__box {
+    margin-bottom: 20px;
+  }
+}
+
+.contact-ooredoo__box:not(:last-child) {
+  margin-right: 25px;
+}
+
+@media (max-width: 820px) {
+  .contact-ooredoo__box:not(:last-child) {
+    margin-right: 16px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1025px) {
+  .contact-ooredoo__box:not(:last-child) {
+    margin-right: 14px;
+  }
+}
+
+.contact-ooredoo__img {
+  margin-bottom: 25px;
+}
+
+@media (max-width: 820px) {
+  .contact-ooredoo__img {
+    margin-bottom: 17px;
+  }
+}
+
+.contact-ooredoo__img img {
+  max-width: 74px;
+  height: 60px;
+}
+
+@media (max-width: 820px) {
+  .contact-ooredoo__img img {
+    max-width: 36px;
+    height: 36px;
+  }
+}
+
+.contact-ooredoo__link {
+  font: normal normal 600 14px/16px "Rubik", sans-serif;
+  color: rgba(34, 30, 32, 0.7) !important;
+  text-decoration: none !important;
+  padding: 30px 10px 25px;
+  cursor: pointer;
+}
+
+@media (max-width: 820px) {
+  .contact-ooredoo__link {
+    padding: 20px 9px;
+    font-size: 10px;
+    line-height: 13px;
+  }
+}
+
+.contact-ooredoo__link span {
+  text-align: center;
+  width: 62px;
+  display: block;
+  margin: auto;
+}
+
+.contact-popup {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  background-color: #fff;
+  padding-left: 25px;
+  bottom: -130%;
+  transition: all 0.2s ease-in-out;
+}
+
+@media (max-width: 820px) {
+  .contact-popup {
+    bottom: -300%;
+    transition: all 0.1s ease-in-out;
+    padding: 0;
+  }
+}
+
+.contact-popup.active {
+  bottom: 0;
+  top: 0;
+}
+
+@media (max-width: 820px) {
+  .contact-popup.active {
+    top: auto;
+    margin: 0 -15px;
+    padding: 0 15px;
+  }
+}
+
+.contact-popup-top {
+  padding-top: 70px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #eeeeee;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 820px) {
+  .contact-popup-top {
+    padding-top: 50px;
+  }
+}
+
+.contact-popup-top .contact-popup__title {
+  font: normal normal bold 30px/40px "Rubik", sans-serif;
+  color: #221e20;
+  margin: 0;
+}
+
+@media (max-width: 820px) {
+  .contact-popup-top .contact-popup__title {
+    font-size: 18px;
+    line-height: 21px;
+  }
+}
+
+.contact-popup-top img {
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.contact-popup-body {
+  text-align: left;
+}
+
+.contact-popup__hotlines {
+  margin-bottom: 24px;
+}
+
+.contact-popup__label {
+  font: normal normal normal 16px/35px "Noto Sans", sans-serif, Helvetica;
+  color: #221e20;
+  margin: 0 0 3px;
+}
+
+@media (max-width: 820px) {
+  .contact-popup__label {
+    font-size: 12px;
+    line-height: 18px;
+  }
+}
+
+.contact-popup__field {
+  font: normal normal 600 20px/24px "Rubik", sans-serif;
+  color: #ed1c24 !important;
+  text-decoration: none !important;
+}
+
+@media (max-width: 820px) {
+  .contact-popup__field {
+    font-size: 17px;
+    line-height: 20px;
+  }
+}
+
+.get-ooredoo-app {
+  background-color: #ed1c24;
+  padding: 50px 0;
+}
+
+@media (max-width: 820px) {
+  .get-ooredoo-app {
+    padding: 30px 0;
+  }
+}
+
+@media (max-width: 820px) {
+  .ooredoo-qr-code {
+    align-items: flex-start !important;
+  }
+}
+
+.ooredoo-qr-code__img {
+  margin-right: 26px;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-qr-code__img {
+    margin-right: 14px;
+  }
+}
+
+.ooredoo-qr-code__img img {
+  width: 114px;
+  height: 114px;
+  min-width: 114px;
+  min-height: 114px;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-qr-code__img img {
+    width: 105px;
+    height: 105px;
+    min-width: 105px;
+    min-height: 105px;
+  }
+}
+
+@media (max-width: 820px) {
+  .ooredoo-qr-code__info {
+    padding-top: 0;
+    margin-top: -42px;
+  }
+} 
+
+.ooredoo-qr-code__info h5 {
+  font: normal normal 600 24px/28px "Rubik", sans-serif;
+  color: #ffffff;
+  margin: 0 0 9px;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-qr-code__info h5 {
+    font-size: 16px;
+    line-height: 21px;
+    margin-bottom: 3px;
+  }
+}
+
+.ooredoo-qr-code__info p {
+  font: normal normal normal 14px/31px "Noto Sans", sans-serif, Helvetica;
+  color: #ffffff;
+  margin: 0;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-qr-code__info p {
+    font-size: 10px;
+    line-height: 13px;
+    margin-bottom: 3px;
+  }
+}
+
+.ooredoo-app-galleries {
+  height: 100%;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-app-galleries {
+    margin-left: 120px;
+    margin-top: -22px;
+  }
+}
+
+.ooredoo-app-galleries a {
+  margin-right: 12px;
+  display: inline-block;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-app-galleries a {
+    margin-right: 5px;
+  }
+}
+
+.ooredoo-app-galleries img {
+  width: 163px;
+  height: 49px;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+
+@media (max-width: 820px) {
+  .ooredoo-app-galleries img {
+    width: 76px;
+    height: 26px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1025px) {
+  .ooredoo-app-galleries img {
+    width: 145px;
+  }
+}
+
+
+/* START :: T & C */
+.fine-print {
+  background-color: #fff;
+  padding-bottom: 40px;
+}
+.fine-print .fine-print__title {
+  font-size: 20px;
+  font-weight: 900;
+  font-family: "Rubik", sans-serif;
+  line-height: 24px;
+  color: #ed1c24;
+  padding-bottom: 25px;
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
+@media (max-width: 769px) {
+  .fine-print .fine-print__title {
+    font-size: 17px;
+    line-height: 23px;
+    padding-bottom: 32px;
+  }
+}
+.fine-print .accordion > div {
+  border: none;
+  border-bottom: 1px solid #a0a0a0 !important;
+  border-radius: 0;
+}
+.fine-print .accordion > div:first-child {
+  border-top: 1px solid #a0a0a0;
+}
+.fine-print .accordion .card .card-header {
+  border: none;
+  background: none;
+  padding: 15px 0;
+}
+@media (max-width: 769px) {
+  .fine-print .accordion .card .card-header {
+    padding: 23px 0;
+  }
+}
+.fine-print .accordion .card .card-header button {
+  font-size: 18px;
+  font-weight: normal;
+  line-height: 24px;
+  color: #898989;
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-decoration: none;
+  font-family: "Rubik", sans-serif;
+}
+@media (max-width: 769px) {
+  .fine-print .accordion .card .card-header button {
+    font-size: 16px;
+    line-height: 22px;
+    width: 90%;
+    white-space: initial;
+  }
+}
+.fine-print .accordion .card .card-header button:after {
+  content: "";
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/ooredoo-tv/images/chevron-down.svg") no-repeat center center;
+  background-size: contain;
+  width: 14px;
+  height: 25px;
+  display: inline-block;
+  transition: all 0.3s ease-in-out;
+}
+@media (max-width: 769px) {
+  .fine-print .accordion .card .card-header button:after {
+    position: absolute;
+    right: 0;
+  }
+}
+.fine-print .accordion .card .card-header button.active:after {
+  transform: rotate(-180deg);
+}
+.fine-print .accordion .card .card-header button:focus {
+  box-shadow: none;
+}
+.fine-print .accordion .card .card-body {
+  padding: 0 0 1.25rem;
+  font-family: "Noto Sans", sans-serif, Helvetica;
+}
+.fine-print .accordion .card .card-body p {
+  font-family: "Noto Sans", sans-serif, Helvetica;
+}
+.fine-print .accordion .card_with-link a {
+  color: #898989;
+  font: normal normal normal 18px/24px "Noto Sans", sans-serif, Helvetica;
+  padding: 21px 0;
+  display: inline-block;
+  text-decoration: none;
+}
+@media (max-width: 769px) {
+  .fine-print .accordion .card_with-link a {
+    font-size: 16px;
+    line-height: 22px;
+  }
+}
+.fine-print .accordion .card_with-link a img {
+  width: 14px;
+  height: 14px;
+  margin-left: 8px;
+}
+/* END :: T & C */
+
+
+/* START :: Need To Help */
+.need-to-help-section {
+  padding: 0 0 55px;
+  position: relative;
+  background-color: #FFF;
+}
+@media(max-width: 820px) {
+  .need-to-help-section {
+      background-color: #FFF;
+  }
+}
+/* .need-to-help-section::before {
+  content: "";
+  background: transparent linear-gradient(0deg, #FFF 0%, #F1F0F5 100%) 0 0 no-repeat padding-box;
+  height: 182px;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+} */
+@media(max-width: 820px) {
+  .need-to-help-section::before {
+      display: none;
+  }
+}
+@media(max-width: 820px) {
+  .need-to-help-section.for-inner-page::before {
+      display: block;
+  }
+}
+.need-to-help-section .need-to-help-box {
+  border: 1px solid #E0E0E0;
+  border-radius: 15px;
+  padding: 36px 40px;
+  background-color: #FDFDFD;
+  position: relative;
+  z-index: 7;
+}
+@media(max-width: 820px) {
+  .need-to-help-section .need-to-help-box {
+      padding: 28px 23px;
+      position: relative;
+  }
+  .need-to-help-section .need-to-help-box [class*="col"] {
+      position: static;
+  }
+}
+@media(min-width: 992px) and(max-width: 1025px) {
+  .need-to-help-section .need-to-help-box {
+      padding: 36px 25px;
+  }
+}
+.need-to-help-section .need-to-help__title {
+  color: #221E20;
+  font-size: 20px;
+  font-weight: 900;
+  font-family: "Rubik", sans-serif;
+  margin-bottom: 30px;
+  background: url("https://www.ooredoo.qa/web/wp-content/themes/ooredoo-cms/ooredoo-tv/images/FAQ.svg") no-repeat left center;
+  padding-left: 67px;
+  height: 52px;
+  line-height: 52px;
+}
+@media(max-width: 820px) {
+  .need-to-help-section .need-to-help__title {
+      width: -webkit-max-content;
+      width: -moz-max-content;
+      width: max-content;
+      margin: auto auto 25px;
+      font-size: 25px;
+  }
+}
+.need-to-help-section .need-to-help__description {
+  padding-left: 67px;
+}
+@media(max-width: 820px) {
+  .need-to-help-section .need-to-help__description {
+      padding-left: 0;
+      text-align: center;
+      margin-bottom: 25px;
+  }
+}
+.need-to-help-section .need-to-help__description p {
+  color: #221E20;
+  font-size: 17px;
+  font-weight: normal;
+  font-family: "Noto Sans", sans-serif, Helvetica;
+  line-height: 19px;
+  margin-bottom: 30px;
+}
+@media(max-width: 820px) {
+  .need-to-help-section .need-to-help__description p {
+      font-size: 15px;
+      line-height: 17px;
+  }
+}
+.need-to-help-section .link-with-arrow {
+  text-transform: uppercase;
+  padding-left: 67px;
+}
+@media(max-width: 820px) {
+  .need-to-help-section .link-with-arrow {
+      padding-left: 0;
+      position: absolute;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: -webkit-max-content;
+      width: -moz-max-content;
+      width: max-content;
+      height: 44px;
+      width: 227px;
+      background-color: #ED1B24;
+      border-radius: 50px;
+      color: #FFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 12px;
+  }
+  .need-to-help-section .link-with-arrow::after {
+      display: none;
+  }
+}
+.need-to-help-section .need-to-help__links {
+  margin-top: -8px;
+  display: flex;
+  flex-flow: row wrap;
+}
+@media(max-width: 820px) {
+  .need-to-help-section .need-to-help__links {
+      flex-direction: column;
+  }
+}
+.need-to-help-section .need-to-help__links li {
+  position: relative;
+  flex: 0 0 50%;
+  max-width: 50%;
+}
+@media(max-width: 820px) {
+  .need-to-help-section .need-to-help__links li {
+      flex: 0 0 100%;
+      max-width: 100%;
+  }
+}
+.need-to-help-section .need-to-help__links li:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+  border-radius: 50%;
+  background-color: #ED1B24;
+  margin-right: 6px;
+}
+.need-to-help-section .need-to-help__links li a {
+  color: #2F2F2F;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: "Noto Sans", sans-serif, Helvetica;
+  line-height: 37px;
+  text-decoration: underline !important;
+}
+@media(max-width: 820px) {
+  .need-to-help-section .need-to-help-box {
+      padding: 28px 23px 85px !important;
+      position: relative;
+  }
+}
+.recharge-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9991;
+  background-color: rgba(144, 144, 144, 0.26);
+  display: none;
+}
+
+.recharge-popup .container {
+  max-width: 936px;
+  padding: 60px 0 20px;
+}
+
+@media(max-width: 820px) {
+  .recharge-popup .container {
+      padding: 38px 28px;
+  }
+}
+
+.recharge-popup__body {
+  background-color: #fff;
+  box-shadow: 0 0 6px #00000015;
+  border-radius: 39px 39px 0 0;
+  height: 591px;
+  position: absolute;
+  bottom: -100%;
+  left: 0;
+  right: 0;
+  transition: all 0.3s ease-in-out;
+  text-align: left;
+}
+
+.recharge-popup__title {
+  font: normal normal 900 20px / 24px "Rubik", sans-serif;
+  color: #e91c24;
+  padding-bottom: 21px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #dddddd;
+}
+
+@media(max-width: 820px) {
+  .recharge-popup__title {
+      margin-bottom: 21px;
+      text-align: left;
+  }
+}
+
+.recharge-popup__close {
+  border: none !important;
+  background: none;
+  outline: 0 !important;
+  cursor: pointer;
+}
+
+@media(max-width: 820px) {
+  .recharge-popup__close {
+      margin-left: 30px;
+  }
+}
+
+.recharge-popup__close img {
+  width: 18px;
+  height: 19px;
+}
+
+.recharge-popup__data {
+  overflow-y: auto;
+  height: 430px;
+}
+
+.recharge-popup__body-title {
+  font: normal normal 900 20px / 24px "Rubik", sans-serif;
+  color: #221e20;
+  margin-bottom: 21px;
+}
+/* END :: Need To Help */
+
+
+/* START :: The new css code that related to the new sections */
+.video-section {
+  background: url("../images/blue-bg.png") no-repeat center center;
+  background-size: cover;
+  padding: 34px 0;
+}
+.video-section .container {
+  max-width: 1234px;
+}
+.video-section__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video-section__wrapper iframe {
+  width: 585px;
+  height: 341px;
+  min-width: 585px;
+  min-height: 341px;
+  border-radius: 22px;
+}
+.video-section__info {
+  height: 100%;
+  padding-left: 105px;
+}
+.video-section__title {
+  font: normal normal 900 40px/50px "Rubik", sans-serif;
+  color: #FFFFFF;
+  margin: 0 0 12px;
+}
+.video-section__brief {
+  font: normal normal 600 22px/30px "Rubik", sans-serif;
+  color: #FFFFFF;
+  margin-bottom: 20px;
+}
+.video-section__cta {
+  font: normal normal 600 14px/17px "Noto Sans", sans-serif, Helvetica;
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 24px;
+  background-color: #ED1C24;
+  border-radius: 29px;
+  width: max-content;
+}
+
+.existing-customer-msg {
+  background-color: #FFF6C6;
+  border: 1px solid #FFD500;
+  font: normal normal normal 18px/30px "Rubik", sans-serif;
+  color: #000000;
+  margin: auto;
+  padding: 34px;
+  border-radius: 15px;
+  max-width: 900px;
+}
+.new-customer-top {
+  padding: 0 45px;
+  margin-bottom: 80px;
+}
+.new-customer-top p {
+  font: normal normal bold 22px/27px "Rubik", sans-serif;
+  color: #212121;
+  margin: 0;
+}
+.new-customer-top a {
+  
+}
+
+/**/
+.new-customer-cards .row {
+  margin: 0;
+  padding: 0 17px;
+}
+.ooredoo1-offer-card {
+  background-color: #ffffff;
+  box-shadow: 0px 3px 6px #00000029;
+  border-radius: 10px;
+  padding: 55px 18px 20px;
+  position: relative;
+  min-height: 274px;
+}
+@media (max-width: 769px) {
+  .ooredoo1-offer-card {
+    width: 100%;
+    min-height: 272px;
+    margin-bottom: 78px;
+  }
+  .ooredoo1-offer-card:not(.best-saller-card) {
+    padding-top: 26px;
+  }
+}
+.ooredoo1-offer-card .exclusive-label,
+.ooredoo1-offer-card .best-saller-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ooredoo1-offer-card .exclusive-label {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 40px;
+  background-color: #ed1c24;
+  border-radius: 12px 12px 0px 0px;
+  font: normal normal 900 16px/20px "Rubik";
+  color: #ffffff;
+}
+.ooredoo1-offer-card .best-saller-label {
+  height: 26px;
+  position: absolute;
+  left: 18px;
+  top: 26px;
+  background-color: #ffe886;
+  font: normal normal 600 12px/14px "Noto Sans", sans-serif, Helvetica;
+  color: #3e3e3e;
+  border-radius: 3px;
+  padding: 2px 12px;
+}
+
+.ooredoo1-offer-card__main-info {
+  margin-bottom: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mbps-and-credits .mbps-title {
+  font: normal normal 900 16px/22px "Rubik";
+  color: #221e20;
+  margin-bottom: 3px;
+}
+
+.mbps-and-credits .credits-title {
+  font: normal normal 900 14px/20px "Rubik";
+  color: #575757;
+  margin-bottom: 0;
+}
+
+.price-per-month {
+  text-align: right;
+}
+.price-per-month .qr-price {
+  font: normal normal 900 18px/17px "Rubik";
+  color: #ee1b25;
+  margin-bottom: 3px;
+}
+.price-per-month .per-month-label {
+  font: normal normal normal 12px/17px "Noto Sans", sans-serif, Helvetica;
+  color: #575757;
+  margin-bottom: 0;
+}
+
+.options-included {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 7px;
+}
+
+.options-included__item {
+  font: normal normal 900 16px/20px "Rubik";
+  color: #5f5f5f;
+  display: inline-flex;
+  align-items: center;
+}
+.options-included__item img {
+  width: 16px;
+  height: auto;
+  margin-left: 5px;
+}
+
+.options-included__label {
+  font: normal normal normal 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #575757;
+}
+
+.terms-n-conditions {
+  text-align: right;
+  margin-top: 8px;
+}
+
+.terms-n-conditions__label {
+  font: normal normal normal 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #575757 !important;
+  text-decoration: underline !important;
+}
+.terms-n-conditions__label:hover {
+  text-decoration: underline !important;
+}
+
+.ooredoo1-order-now {
+  margin-top: 22px;
+}
+
+.ooredoo1-order-now__link {
+  background-color: #ffffff;
+  border: 1px solid #ee1b25;
+  width: 127px;
+  height: 39px;
+  margin: auto;
+  border-radius: 50px;
+  font: normal normal 900 13px/16px "Rubik";
+  color: #ee1b25;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none !important;
+}
+.ooredoo1-order-now__link:hover {
+  color: #fff;
+  background-color: #ee1b25;
+}
+
+.exclusive-big-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff3dd;
+  border-radius: 6px;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+  min-width: 354px;
+  height: 30px;
+  font: italic normal normal 14px/29px "Noto Sans", sans-serif, Helvetica !important;
+  color: #3e3e3e;
+  margin: 12px auto 0;
+  padding: 0 10px;
+}
+@media (max-width: 769px) {
+  .exclusive-big-label {
+    margin-top: 9px;
+    min-width: initial;
+    max-width: 354px;
+    padding: 0 10px;
+    font-size: 13px !important;
+  }
+}
+.qr-price-strike {
+  text-decoration: line-through;
+  color: #212121 !important;
+  font: normal normal bold 14px/17px "Rubik" !important;
+  color: #212121;
+}
+.entertainment-benefits span {
+  font: normal normal bold 15px/18px "Rubik";
+  color: #363636;
+}
+.entertainment-benefits a {
+  font: normal normal normal 14px/19px "Noto Sans", sans-serif, Helvetica;
+  color: #575757 !important;
+  text-decoration: underline !important;
+}
+/**/
+
+.quick-tutorials__top {
+  margin-bottom: 44px;
+}
+.quick-tutorials__top h2 {
+  font: normal normal 600 30px/36px "Rubik", sans-serif;
+  color: #221E20;
+  margin: 0;
+}
+.ooredoo-entertainment .nav-item:not(:last-child) {
+  border-right: 1px solid #797577;
+  margin: 0;
+}
+.ooredoo-entertainment .nav-item {
+  padding: 0 50px;
+  height: 50px;
+}
+.ooredoo-entertainment__card-top {
+  margin-bottom: 14px;
+}
+.ooredoo-entertainment-channels {
+  background-color: #F4F4F4;
+  padding: 10px 13px;
+  border-radius: 10px;
+}
+.ooredoo-entertainment__card .channels-list li:not(:first-child) {
+  margin-left: -12px;
+}
+.ooredoo-entertainment-channels a {
+  font: normal normal normal 14px/17px "Rubik", sans-serif;
+  color: #ED1C24 !important;
+  text-decoration: underline !important;
+}
+.tv-qr-code {
+  background-color: #FFF;
+  padding: 30px 0 47px;
+}
+.tv-qr-code .container {
+  max-width: 700px;
+  background-color: #EA6666;
+  border-radius: 20px;
+  padding: 9px 9px 9px 25px;
+}
+.tv-qr-code h3 {
+  font: normal normal bold 18px/24px "Noto Sans", sans-serif, Helvetica;
+  color: #FFFFFF !important;
+  margin: 0;
+}
+.tv-qr-code h3 a {
+  text-decoration: underline !important;
+  color: #FFFFFF !important;
+}
+.tv-qr-code .container > div {
+  width: 114px;
+  height: 114px;
+  min-width: 114px;
+  min-height: 114px;
+  padding: 9px;
+  background-color: #FFFFFF;
+  border-radius: 15px;
+}
+.tv-qr-code .container > div img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 820px) {
+  .video-section__wrapper iframe {
+    border-radius: 8px;
+    width: 100%;
+    min-width: 100%;
+    height: auto;
+    min-height: 270px;
+  }
+  .video-section__info {
+      padding-left: 0;
+      padding-top: 35px;
+  }
+  .video-section__title {
+    font-size: 30px;
+    line-height: 38px;
+  }
+  .video-section__brief {
+    font-size: 17px;
+    line-height: 23px;
+  }
+  .customer-registeration .container {
+    padding: 30px 15px;
+  }
+  .new-customer-top {
+    padding: 0 8px;
+    margin-bottom: 65px;
+  }
+  .new-customer-top p {
+    font-size: 18px;
+    line-height: 22px;
+    margin-bottom: 17px;
+  }
+  .new-customer-cards .row {
+    padding: 0;
+  }
+  .ooredoo1-offer-card {
+    margin-bottom: 68px;
+  }
+  .customer-registeration .container {
+    padding-bottom: 0;
+  }
+  .quick-tutorials {
+    padding: 0 0 50px;
+  }
+  .quick-tutorials__top {
+      margin-bottom: 27px;
+      flex-direction: column;
+  }
+  .quick-tutorials__top h2 {
+    font-size: 18px;
+    line-height: 22px;
+    margin-bottom: 17px;
+  }
+  .existing-customer-msg {
+    padding: 22px;
+    border-radius: 10px;
+  }
+  .existing-customer-msg {
+    font-size: 15px;
+    line-height: 22px;
+  }
+  .ooredoo-entertainment__tab-title {
+    margin-bottom: 17px;
+  }
+  .ooredoo-entertainment .tab-content .row>div:not(:first-child) {
+    margin-top: 5px;
+  }
+  .ooredoo-entertainment__card-title {
+    font-size: 17px;
+    line-height: 20px;
+  }
+  .ooredoo-entertainment .tab-content {
+    padding-bottom: 15px;
+  }
+  .tv-qr-code {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  .tv-qr-code h3 {
+    margin-right: 15px;
+  }
+}
+/* END :: The new css code that related to the new sections */

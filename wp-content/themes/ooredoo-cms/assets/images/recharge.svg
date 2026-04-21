@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="17.073" height="22.258" viewBox="0 0 17.073 22.258">
+  <defs>
+    <style>
+      .a,
+      .b {
+        fill: none;
+        stroke: #AA14F0;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-miterlimit: 10;
+      }
+
+      .a {
+        stroke-width: 2px;
+      }
+
+      .b {
+        stroke-width: 0.5px;
+      }
+    </style>
+  </defs>
+  <g transform="translate(-6.933 -0.913)">
+    <g transform="translate(7.933 1.983)">
+      <g transform="translate(9.681 0.344)">
+        <path class="a" d="M54.1,8.671,54.123,2.5l2.455,2.432" transform="translate(-51.599 -2.5)" />
+        <line class="a" y1="2.455" x2="2.523" transform="translate(0 0)" />
+      </g>
+      <g transform="translate(0)">
+        <path class="a" d="M13.159,10.635v8.1A2.457,2.457,0,0,1,10.7,21.188H3.455A2.457,2.457,0,0,1,1,18.733V3.455A2.457,2.457,0,0,1,3.455,1h6.584" transform="translate(-1 -1)" />
+        <line class="a" x2="11.929" transform="translate(0.115 16.196)" />
+      </g>
+      <g transform="translate(2.822 6.446)">
+        <ellipse class="b" cx="2.753" cy="0.964" rx="2.753" ry="0.964" />
+        <path class="b" d="M13.3,33.223v1.491h0c0,.551,1.239.986,2.753.986s2.753-.436,2.753-.986h0V33.2" transform="translate(-13.3 -32.259)" />
+        <path class="b" d="M28.978,37.3c.413.161.665.39.665.619,0,.528-1.239.964-2.753.964H26.5" transform="translate(-23.472 -35.419)" />
+        <path class="b" d="M21.806,39.9v1.491h0c0,.551-1.239.986-2.753.986s-2.753-.436-2.753-.986h0V40.5" transform="translate(-15.612 -37.422)" />
+      </g>
+    </g>
+  </g>
+</svg>
